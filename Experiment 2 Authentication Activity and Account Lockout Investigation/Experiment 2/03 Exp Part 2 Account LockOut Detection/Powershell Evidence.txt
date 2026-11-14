@@ -1,0 +1,685 @@
+C:\Windows\system32> Get-WinEvent -FilterHashtable @{
+>>     LogName = 'Security'
+>>     ID = 4625, 4740
+>>     StartTime = $Part2Start
+>> } | Select-Object TimeCreated, Id, Message | Format-List
+
+
+TimeCreated : 11/14/2026 9:02:30 PM
+Id          : 4625
+Message     : An account failed to log on.
+
+              Subject:
+                Security ID:            S-1-0-0
+                Account Name:           -
+                Account Domain:         -
+                Logon ID:               0x0
+
+              Logon Type:                       3
+
+              Account For Which Logon Failed:
+                Security ID:            S-1-0-0
+                Account Name:           LabUser
+                Account Domain:         WORKGROUP
+
+              Failure Information:
+                Failure Reason:         Unknown user name or bad password.
+                Status:                 0xC000006D
+                Sub Status:             0xC000006A
+
+              Process Information:
+                Caller Process ID:      0x0
+                Caller Process Name:    -
+
+              Network Information:
+                Workstation Name:       KALI
+                Source Network Address: 192.168.56.102
+                Source Port:            55824
+
+              Detailed Authentication Information:
+                Logon Process:          NtLmSsp
+                Authentication Package: NTLM
+                Transited Services:     -
+                Package Name (NTLM only):       -
+                Key Length:             0
+
+              This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+              The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a
+              local process such as Winlogon.exe or Services.exe.
+
+              The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+              The Process Information fields indicate which account and process on the system requested the logon.
+
+              The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some
+              cases.
+
+              The authentication information fields provide detailed information about this specific logon request.
+                - Transited services indicate which intermediate services have participated in this logon request.
+                - Package name indicates which sub-protocol was used among the NTLM protocols.
+                - Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+
+TimeCreated : 11/14/2026 9:02:30 PM
+Id          : 4740
+Message     : A user account was locked out.
+
+              Subject:
+                Security ID:            S-1-5-18
+                Account Name:           DESKTOP-KJECTI5$
+                Account Domain:         WORKGROUP
+                Logon ID:               0x3E7
+
+              Account That Was Locked Out:
+                Security ID:            S-1-5-21-1474060762-2629289704-2784916117-1002
+                Account Name:           LabUser
+
+              Additional Information:
+                Caller Computer Name:   KALI
+
+TimeCreated : 11/14/2026 9:02:27 PM
+Id          : 4625
+Message     : An account failed to log on.
+
+              Subject:
+                Security ID:            S-1-0-0
+                Account Name:           -
+                Account Domain:         -
+                Logon ID:               0x0
+
+              Logon Type:                       3
+
+              Account For Which Logon Failed:
+                Security ID:            S-1-0-0
+                Account Name:           LabUser
+                Account Domain:         WORKGROUP
+
+              Failure Information:
+                Failure Reason:         Unknown user name or bad password.
+                Status:                 0xC000006D
+                Sub Status:             0xC000006A
+
+              Process Information:
+                Caller Process ID:      0x0
+                Caller Process Name:    -
+
+              Network Information:
+                Workstation Name:       KALI
+                Source Network Address: 192.168.56.102
+                Source Port:            55822
+
+              Detailed Authentication Information:
+                Logon Process:          NtLmSsp
+                Authentication Package: NTLM
+                Transited Services:     -
+                Package Name (NTLM only):       -
+                Key Length:             0
+
+              This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+              The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a
+              local process such as Winlogon.exe or Services.exe.
+
+              The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+              The Process Information fields indicate which account and process on the system requested the logon.
+
+              The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some
+              cases.
+
+              The authentication information fields provide detailed information about this specific logon request.
+                - Transited services indicate which intermediate services have participated in this logon request.
+                - Package name indicates which sub-protocol was used among the NTLM protocols.
+                - Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+
+TimeCreated : 11/14/2026 9:02:07 PM
+Id          : 4625
+Message     : An account failed to log on.
+
+              Subject:
+                Security ID:            S-1-0-0
+                Account Name:           -
+                Account Domain:         -
+                Logon ID:               0x0
+
+              Logon Type:                       3
+
+              Account For Which Logon Failed:
+                Security ID:            S-1-0-0
+                Account Name:           LabUser
+                Account Domain:         WORKGROUP
+
+              Failure Information:
+                Failure Reason:         Unknown user name or bad password.
+                Status:                 0xC000006D
+                Sub Status:             0xC000006A
+
+              Process Information:
+                Caller Process ID:      0x0
+                Caller Process Name:    -
+
+              Network Information:
+                Workstation Name:       KALI
+                Source Network Address: 192.168.56.102
+                Source Port:            53994
+
+              Detailed Authentication Information:
+                Logon Process:          NtLmSsp
+                Authentication Package: NTLM
+                Transited Services:     -
+                Package Name (NTLM only):       -
+                Key Length:             0
+
+              This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+              The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a
+              local process such as Winlogon.exe or Services.exe.
+
+              The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+              The Process Information fields indicate which account and process on the system requested the logon.
+
+              The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some
+              cases.
+
+              The authentication information fields provide detailed information about this specific logon request.
+                - Transited services indicate which intermediate services have participated in this logon request.
+                - Package name indicates which sub-protocol was used among the NTLM protocols.
+                - Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+
+TimeCreated : 11/14/2026 9:01:47 PM
+Id          : 4625
+Message     : An account failed to log on.
+
+              Subject:
+                Security ID:            S-1-0-0
+                Account Name:           -
+                Account Domain:         -
+                Logon ID:               0x0
+
+              Logon Type:                       3
+
+              Account For Which Logon Failed:
+                Security ID:            S-1-0-0
+                Account Name:           LabUser
+
+                Account Domain:         WORKGROUP
+
+              Failure Information:
+                Failure Reason:         Unknown user name or bad password.
+                Status:                 0xC000006D
+                Sub Status:             0xC0000064
+
+              Process Information:
+                Caller Process ID:      0x0
+                Caller Process Name:    -
+
+              Network Information:
+                Workstation Name:       KALI
+                Source Network Address: 192.168.56.102
+                Source Port:            60350
+
+              Detailed Authentication Information:
+                Logon Process:          NtLmSsp
+                Authentication Package: NTLM
+                Transited Services:     -
+                Package Name (NTLM only):       -
+                Key Length:             0
+
+              This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+              The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a
+              local process such as Winlogon.exe or Services.exe.
+
+              The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+              The Process Information fields indicate which account and process on the system requested the logon.
+
+              The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some
+              cases.
+
+              The authentication information fields provide detailed information about this specific logon request.
+                - Transited services indicate which intermediate services have participated in this logon request.
+                - Package name indicates which sub-protocol was used among the NTLM protocols.
+                - Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+
+TimeCreated : 11/14/2026 9:01:32 PM
+Id          : 4625
+Message     : An account failed to log on.
+
+              Subject:
+                Security ID:            S-1-0-0
+                Account Name:           -
+                Account Domain:         -
+                Logon ID:               0x0
+
+              Logon Type:                       3
+
+              Account For Which Logon Failed:
+                Security ID:            S-1-0-0
+                Account Name:           LabUser
+
+                Account Domain:         WORKGROUP
+
+              Failure Information:
+                Failure Reason:         Unknown user name or bad password.
+                Status:                 0xC000006D
+                Sub Status:             0xC0000064
+
+              Process Information:
+                Caller Process ID:      0x0
+                Caller Process Name:    -
+
+              Network Information:
+                Workstation Name:       KALI
+                Source Network Address: 192.168.56.102
+                Source Port:            55034
+
+              Detailed Authentication Information:
+                Logon Process:          NtLmSsp
+                Authentication Package: NTLM
+                Transited Services:     -
+                Package Name (NTLM only):       -
+                Key Length:             0
+
+              This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+              The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a
+              local process such as Winlogon.exe or Services.exe.
+
+              The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+              The Process Information fields indicate which account and process on the system requested the logon.
+
+              The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some
+              cases.
+
+              The authentication information fields provide detailed information about this specific logon request.
+                - Transited services indicate which intermediate services have participated in this logon request.
+                - Package name indicates which sub-protocol was used among the NTLM protocols.
+                - Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+
+TimeCreated : 11/14/2026 9:01:19 PM
+Id          : 4625
+Message     : An account failed to log on.
+
+              Subject:
+                Security ID:            S-1-0-0
+                Account Name:           -
+                Account Domain:         -
+                Logon ID:               0x0
+
+              Logon Type:                       3
+
+              Account For Which Logon Failed:
+                Security ID:            S-1-0-0
+                Account Name:           LabUser
+                Account Domain:         WORKGROUP
+
+              Failure Information:
+                Failure Reason:         Unknown user name or bad password.
+                Status:                 0xC000006D
+                Sub Status:             0xC000006A
+
+              Process Information:
+                Caller Process ID:      0x0
+                Caller Process Name:    -
+
+              Network Information:
+                Workstation Name:       KALI
+                Source Network Address: 192.168.56.102
+                Source Port:            59254
+
+              Detailed Authentication Information:
+                Logon Process:          NtLmSsp
+                Authentication Package: NTLM
+                Transited Services:     -
+                Package Name (NTLM only):       -
+                Key Length:             0
+
+              This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+              The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a
+              local process such as Winlogon.exe or Services.exe.
+
+              The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+              The Process Information fields indicate which account and process on the system requested the logon.
+
+              The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some
+              cases.
+
+              The authentication information fields provide detailed information about this specific logon request.
+                - Transited services indicate which intermediate services have participated in this logon request.
+                - Package name indicates which sub-protocol was used among the NTLM protocols.
+                - Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+
+TimeCreated : 11/14/2026 9:01:17 PM
+Id          : 4625
+Message     : An account failed to log on.
+
+              Subject:
+                Security ID:            S-1-0-0
+                Account Name:           -
+                Account Domain:         -
+                Logon ID:               0x0
+
+              Logon Type:                       3
+
+              Account For Which Logon Failed:
+                Security ID:            S-1-0-0
+                Account Name:           LabUser
+                Account Domain:         WORKGROUP
+
+              Failure Information:
+                Failure Reason:         Unknown user name or bad password.
+                Status:                 0xC000006D
+                Sub Status:             0xC000006A
+
+              Process Information:
+                Caller Process ID:      0x0
+                Caller Process Name:    -
+
+              Network Information:
+                Workstation Name:       KALI
+                Source Network Address: 192.168.56.102
+                Source Port:            59246
+
+              Detailed Authentication Information:
+                Logon Process:          NtLmSsp
+                Authentication Package: NTLM
+                Transited Services:     -
+                Package Name (NTLM only):       -
+                Key Length:             0
+
+              This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+              The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a
+              local process such as Winlogon.exe or Services.exe.
+
+              The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+              The Process Information fields indicate which account and process on the system requested the logon.
+
+              The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some
+              cases.
+
+              The authentication information fields provide detailed information about this specific logon request.
+                - Transited services indicate which intermediate services have participated in this logon request.
+                - Package name indicates which sub-protocol was used among the NTLM protocols.
+                - Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+
+TimeCreated : 11/14/2026 9:00:51 PM
+Id          : 4625
+Message     : An account failed to log on.
+
+              Subject:
+                Security ID:            S-1-0-0
+                Account Name:           -
+                Account Domain:         -
+                Logon ID:               0x0
+
+              Logon Type:                       3
+
+              Account For Which Logon Failed:
+                Security ID:            S-1-0-0
+                Account Name:           LabUser
+                Account Domain:         WORKGROUP
+
+              Failure Information:
+                Failure Reason:         Unknown user name or bad password.
+                Status:                 0xC000006D
+                Sub Status:             0xC000006A
+
+              Process Information:
+                Caller Process ID:      0x0
+                Caller Process Name:    -
+
+              Network Information:
+                Workstation Name:       KALI
+                Source Network Address: 192.168.56.102
+                Source Port:            48118
+
+              Detailed Authentication Information:
+                Logon Process:          NtLmSsp
+                Authentication Package: NTLM
+                Transited Services:     -
+                Package Name (NTLM only):       -
+                Key Length:             0
+
+              This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+              The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a
+              local process such as Winlogon.exe or Services.exe.
+
+              The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+              The Process Information fields indicate which account and process on the system requested the logon.
+
+              The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some
+              cases.
+
+              The authentication information fields provide detailed information about this specific logon request.
+                - Transited services indicate which intermediate services have participated in this logon request.
+                - Package name indicates which sub-protocol was used among the NTLM protocols.
+                - Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+
+TimeCreated : 11/14/2026 9:00:45 PM
+Id          : 4625
+Message     : An account failed to log on.
+
+              Subject:
+                Security ID:            S-1-0-0
+                Account Name:           -
+                Account Domain:         -
+                Logon ID:               0x0
+
+              Logon Type:                       3
+
+              Account For Which Logon Failed:
+                Security ID:            S-1-0-0
+                Account Name:           LabUser
+                Account Domain:         WORKGROUP
+
+              Failure Information:
+                Failure Reason:         Unknown user name or bad password.
+                Status:                 0xC000006D
+                Sub Status:             0xC000006A
+
+              Process Information:
+                Caller Process ID:      0x0
+                Caller Process Name:    -
+
+              Network Information:
+                Workstation Name:       KALI
+                Source Network Address: 192.168.56.102
+                Source Port:            40584
+
+              Detailed Authentication Information:
+                Logon Process:          NtLmSsp
+                Authentication Package: NTLM
+                Transited Services:     -
+                Package Name (NTLM only):       -
+                Key Length:             0
+
+              This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+              The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a
+              local process such as Winlogon.exe or Services.exe.
+
+              The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+              The Process Information fields indicate which account and process on the system requested the logon.
+
+              The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some
+              cases.
+
+              The authentication information fields provide detailed information about this specific logon request.
+                - Transited services indicate which intermediate services have participated in this logon request.
+                - Package name indicates which sub-protocol was used among the NTLM protocols.
+                - Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+
+TimeCreated : 11/14/2026 9:00:33 PM
+Id          : 4625
+Message     : An account failed to log on.
+
+              Subject:
+                Security ID:            S-1-0-0
+                Account Name:           -
+                Account Domain:         -
+                Logon ID:               0x0
+
+              Logon Type:                       3
+
+              Account For Which Logon Failed:
+                Security ID:            S-1-0-0
+                Account Name:           LabUser
+                Account Domain:         WORKGROUP
+
+              Failure Information:
+                Failure Reason:         Unknown user name or bad password.
+                Status:                 0xC000006D
+                Sub Status:             0xC000006A
+
+              Process Information:
+                Caller Process ID:      0x0
+                Caller Process Name:    -
+
+              Network Information:
+                Workstation Name:       KALI
+                Source Network Address: 192.168.56.102
+                Source Port:            56560
+
+              Detailed Authentication Information:
+                Logon Process:          NtLmSsp
+                Authentication Package: NTLM
+                Transited Services:     -
+                Package Name (NTLM only):       -
+                Key Length:             0
+
+              This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+              The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a
+              local process such as Winlogon.exe or Services.exe.
+
+              The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+              The Process Information fields indicate which account and process on the system requested the logon.
+
+              The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some
+              cases.
+
+              The authentication information fields provide detailed information about this specific logon request.
+                - Transited services indicate which intermediate services have participated in this logon request.
+                - Package name indicates which sub-protocol was used among the NTLM protocols.
+                - Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+
+TimeCreated : 11/14/2026 8:59:42 PM
+Id          : 4625
+Message     : An account failed to log on.
+
+              Subject:
+                Security ID:            S-1-0-0
+                Account Name:           -
+                Account Domain:         -
+                Logon ID:               0x0
+
+              Logon Type:                       3
+
+              Account For Which Logon Failed:
+                Security ID:            S-1-0-0
+                Account Name:           LabUser
+                Account Domain:         WORKGROUP
+
+              Failure Information:
+                Failure Reason:         Unknown user name or bad password.
+                Status:                 0xC000006D
+                Sub Status:             0xC000006A
+
+              Process Information:
+                Caller Process ID:      0x0
+                Caller Process Name:    -
+
+              Network Information:
+                Workstation Name:       KALI
+                Source Network Address: 192.168.56.102
+                Source Port:            49416
+
+              Detailed Authentication Information:
+                Logon Process:          NtLmSsp
+                Authentication Package: NTLM
+                Transited Services:     -
+                Package Name (NTLM only):       -
+                Key Length:             0
+
+              This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+              The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a
+              local process such as Winlogon.exe or Services.exe.
+
+              The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+              The Process Information fields indicate which account and process on the system requested the logon.
+
+              The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some
+              cases.
+
+              The authentication information fields provide detailed information about this specific logon request.
+                - Transited services indicate which intermediate services have participated in this logon request.
+                - Package name indicates which sub-protocol was used among the NTLM protocols.
+                - Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
+
+TimeCreated : 11/14/2026 8:54:51 PM
+Id          : 4625
+Message     : An account failed to log on.
+
+              Subject:
+                Security ID:            S-1-0-0
+                Account Name:           -
+                Account Domain:         -
+                Logon ID:               0x0
+
+              Logon Type:                       3
+
+              Account For Which Logon Failed:
+                Security ID:            S-1-0-0
+                Account Name:           LabUser
+                Account Domain:         WORKGROUP
+
+              Failure Information:
+                Failure Reason:         Unknown user name or bad password.
+                Status:                 0xC000006D
+                Sub Status:             0xC000006A
+
+              Process Information:
+                Caller Process ID:      0x0
+                Caller Process Name:    -
+
+              Network Information:
+                Workstation Name:       KALI
+                Source Network Address: 192.168.56.102
+                Source Port:            36820
+
+              Detailed Authentication Information:
+                Logon Process:          NtLmSsp
+                Authentication Package: NTLM
+                Transited Services:     -
+                Package Name (NTLM only):       -
+                Key Length:             0
+
+              This event is generated when a logon request fails. It is generated on the computer where access was attempted.
+
+              The Subject fields indicate the account on the local system which requested the logon. This is most commonly a service such as the Server service, or a
+              local process such as Winlogon.exe or Services.exe.
+
+              The Logon Type field indicates the kind of logon that was requested. The most common types are 2 (interactive) and 3 (network).
+
+              The Process Information fields indicate which account and process on the system requested the logon.
+
+              The Network Information fields indicate where a remote logon request originated. Workstation name is not always available and may be left blank in some
+              cases.
+
+              The authentication information fields provide detailed information about this specific logon request.
+                - Transited services indicate which intermediate services have participated in this logon request.
+                - Package name indicates which sub-protocol was used among the NTLM protocols.
+                - Key length indicates the length of the generated session key. This will be 0 if no session key was requested.
