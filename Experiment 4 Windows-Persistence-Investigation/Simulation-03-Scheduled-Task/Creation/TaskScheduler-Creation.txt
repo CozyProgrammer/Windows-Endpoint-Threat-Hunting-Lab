@@ -1,0 +1,14 @@
+﻿
+
+TimeCreated : 11/19/2026 4:19:08 AM
+LogName     : Microsoft-Windows-TaskScheduler/Operational
+Id          : 106
+Message     : User "DESKTOP-KJECTI5\Hassan"  registered Task Scheduler task "\exp04_task"
+
+TimeCreated : 11/19/2026 4:19:08 AM
+LogName     : Microsoft-Windows-TaskScheduler/Operational
+Id          : 140
+Message     : User "DESKTOP-KJECTI5\Hassan"  updated Task Scheduler task "\exp04_task"
+
+
+

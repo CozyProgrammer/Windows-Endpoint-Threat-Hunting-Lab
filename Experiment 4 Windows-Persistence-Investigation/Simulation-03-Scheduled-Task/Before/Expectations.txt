@@ -1,0 +1,18 @@
+﻿SIMULATION 03 - SCHEDULED TASK - EXPECTATIONS
+Written: 2026-11-19T04:17:40.3626393+05:00 (before the simulation is run)
+
+CREATION
+1. Sysmon Event 1 and Security 4688 for schtasks.exe, command line contains /create and exp04_task, parent powershell.exe, High integrity.
+2. Security 4698 (task created): TaskName \exp04_task, command C:\Exp04\exp04_task.cmd, a logon trigger in the task XML.
+3. Task Scheduler 106 (task registered) for \exp04_task.
+4. PowerShell 4104 contains the typed schtasks command.
+5. Sysmon 11 (task file under C:\Windows\System32\Tasks) and Sysmon 12/13 (TaskCache registry) may appear. Record whether they do.
+EXECUTION
+6. After sign-in, Task Scheduler events for the task (119 triggered, 100 started, 129 process created, 200 action started, 201 action completed, 102 finished). Record which ones appear.
+7. Sysmon Event 1 for cmd.exe running exp04_task.cmd. Record the parent process and integrity level.
+8. C:\Exp04\exp04_marker.txt gets a line ending with exp04_task.cmd.
+9. Security 4647 at sign-out and 4624 (Logon Type 2) at sign-in.
+CLEANUP
+10. schtasks /delete: Sysmon 1 and 4688, Security 4699, Task Scheduler 141.
+11. schtasks /query says it cannot find the task, and After-State equals the baseline (task State ignored).
+UNKNOWN (record what happens): delay before execution; parent process; integrity level.

@@ -1,0 +1,255 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261119035116
+Username: DESKTOP-KJECTI5\Hassan
+RunAs User: DESKTOP-KJECTI5\Hassan
+Configuration Name: 
+Machine: DESKTOP-KJECTI5 (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 7884
+PSVersion: 5.1.19041.3803
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3803
+BuildVersion: 10.0.19041.3803
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-02-Startup-Folder\Execution\Sim2-Execution-and-Cleanup-Transcript.txt
+True
+19/11/2026  3:49:33.72 exp04_startup.cmd
+
+Hash                                                             Path
+----                                                             ----
+69A374E9C9E899CBE2FF65C3967BDF31B1875F510D5F2C85C3ECF6B0A7C88ABD C:\Exp04\exp04_marker.txt
+69A374E9C9E899CBE2FF65C3967BDF31B1875F510D5F2C85C3ECF6B0A7C88ABD C:\Users\Hassan\Desktop\Experiment-04-Windows-Persi...
+
+
+PS C:\Windows\system32> $from = (GetMark 'Sim2_LogoffTime').AddMinutes(-1); $to = Get-Date
+Export-Evidence $from $to 'exp04_startup|exp04_marker' "$sim2\Execution" 'Execution'
+Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4624,4634,4647; StartTime=$from; EndTime=$to} -ErrorAction SilentlyContinue |
+  Where-Object { $PSItem.Message -match 'Hassan' } | Sort-Object TimeCreated |
+  Select-Object TimeCreated, Id, @{n='LogonType';e={ if ($PSItem.Message -match 'Logon Type:\s+(\d+)') { $Matches[1] } }} |
+  Tee-Object -Variable lg | Format-Table -AutoSize
+$lg | Format-Table -AutoSize | Out-File "$sim2\Execution\Logon-Logoff-Events.txt" -Encoding UTF8
+Sysmon           1 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-02-Startup-Folder\Execution\Sysmon-Execution.txt
+Security         1 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-02-Startup-Folder\Execution\Security-Execution.txt
+PowerShell-4104  3 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-02-Startup-Folder\Execution\PowerShell-4104-Execution.txt
+TaskScheduler    0 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-02-Startup-Folder\Execution\TaskScheduler-Execution.txt
+
+TimeCreated             Id LogonType
+-----------             -- ---------
+11/19/2026 3:47:39 AM 4647
+11/19/2026 3:48:47 AM 4624 2
+11/19/2026 3:48:47 AM 4624 2
+
+
+PS C:\Windows\system32> Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-Sysmon/Operational'; Id=1; StartTime=(Get-Date).AddMinutes(-20)} | Where-Object { $PSItem.Message -match 'exp04_startup.cmd' } | Format-List TimeCreated, Id, Message
+
+
+TimeCreated : 11/19/2026 3:49:29 AM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-18 22:49:29.026
+              ProcessGuid: {9be3f2bc-2b79-6afe-f208-000000002600}
+              ProcessId: 64
+              Image: C:\Windows\System32\cmd.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Windows Command Processor
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: Cmd.Exe
+              CommandLine: C:\Windows\system32\cmd.exe /c ""C:\Users\Hassan\AppData\Roaming\Microsoft\Windows\Start
+              Menu\Programs\Startup\exp04_startup.cmd" "
+              CurrentDirectory: C:\Windows\system32\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-2b4f-6afe-fee5-790000000000}
+              LogonId: 0x79E5FE
+              TerminalSessionId: 2
+              IntegrityLevel: Medium
+              Hashes: MD5=CB6CD09F6A25744A8FA6E4B3E4D260C5,SHA256=265B69033CEA7A9F8214A34CD9B17912909AF46C7A47395DD7BB8
+              93A24507E59,IMPHASH=272245E2988E1E430500B852C4FB5E18
+              ParentProcessGuid: {9be3f2bc-2b55-6afe-9d08-000000002600}
+              ParentProcessId: 5312
+              ParentImage: C:\Windows\explorer.exe
+              ParentCommandLine: C:\Windows\Explorer.EXE
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+
+
+PS C:\Windows\system32> Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4624; StartTime=(Get-Date).AddMinutes(-20)} | Where-Object { $PSItem.Message -match 'Logon Type:\s+2' -and $PSItem.Message -match 'Hassan' } | Format-List TimeCreated, Id, Message
+
+
+TimeCreated : 11/19/2026 3:48:47 AM
+Id          : 4624
+Message     : An account was successfully logged on.
+
+              Subject:
+              	Security ID:		S-1-5-18
+              	Account Name:		DESKTOP-KJECTI5$
+              	Account Domain:		WORKGROUP
+              	Logon ID:		0x3E7
+
+              Logon Information:
+              	Logon Type:		2
+              	Restricted Admin Mode:	-
+              	Virtual Account:		No
+              	Elevated Token:		No
+
+              Impersonation Level:		Impersonation
+
+              New Logon:
+              	Security ID:		S-1-5-21-1474060762-2629289704-2784916117-1001
+              	Account Name:		Hassan
+              	Account Domain:		DESKTOP-KJECTI5
+              	Logon ID:		0x79E5FE
+              	Linked Logon ID:		0x79E55C
+              	Network Account Name:	-
+              	Network Account Domain:	-
+              	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+
+              Process Information:
+              	Process ID:		0x564
+              	Process Name:		C:\Windows\System32\svchost.exe
+
+              Network Information:
+              	Workstation Name:	DESKTOP-KJECTI5
+              	Source Network Address:	127.0.0.1
+              	Source Port:		0
+
+              Detailed Authentication Information:
+              	Logon Process:		User32
+              	Authentication Package:	Negotiate
+              	Transited Services:	-
+              	Package Name (NTLM only):	-
+              	Key Length:		0
+
+              This event is generated when a logon session is created. It is generated on the computer that was
+              accessed.
+
+              The subject fields indicate the account on the local system which requested the logon. This is most
+              commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+              The logon type field indicates the kind of logon that occurred. The most common types are 2
+              (interactive) and 3 (network).
+
+              The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was
+              logged on.
+
+              The network fields indicate where a remote logon request originated. Workstation name is not always
+              available and may be left blank in some cases.
+
+              The impersonation level field indicates the extent to which a process in the logon session can
+              impersonate.
+
+              The authentication information fields provide detailed information about this specific logon request.
+              	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+              	- Transited services indicate which intermediate services have participated in this logon request.
+              	- Package name indicates which sub-protocol was used among the NTLM protocols.
+              	- Key length indicates the length of the generated session key. This will be 0 if no session key was
+              requested.
+
+TimeCreated : 11/19/2026 3:48:47 AM
+Id          : 4624
+Message     : An account was successfully logged on.
+
+              Subject:
+              	Security ID:		S-1-5-18
+              	Account Name:		DESKTOP-KJECTI5$
+              	Account Domain:		WORKGROUP
+              	Logon ID:		0x3E7
+
+              Logon Information:
+              	Logon Type:		2
+              	Restricted Admin Mode:	-
+              	Virtual Account:		No
+              	Elevated Token:		Yes
+
+              Impersonation Level:		Impersonation
+
+              New Logon:
+              	Security ID:		S-1-5-21-1474060762-2629289704-2784916117-1001
+              	Account Name:		Hassan
+              	Account Domain:		DESKTOP-KJECTI5
+              	Logon ID:		0x79E55C
+              	Linked Logon ID:		0x79E5FE
+              	Network Account Name:	-
+              	Network Account Domain:	-
+              	Logon GUID:		{00000000-0000-0000-0000-000000000000}
+
+              Process Information:
+              	Process ID:		0x564
+              	Process Name:		C:\Windows\System32\svchost.exe
+
+              Network Information:
+              	Workstation Name:	DESKTOP-KJECTI5
+              	Source Network Address:	127.0.0.1
+              	Source Port:		0
+
+              Detailed Authentication Information:
+              	Logon Process:		User32
+              	Authentication Package:	Negotiate
+              	Transited Services:	-
+              	Package Name (NTLM only):	-
+              	Key Length:		0
+
+              This event is generated when a logon session is created. It is generated on the computer that was
+              accessed.
+
+              The subject fields indicate the account on the local system which requested the logon. This is most
+              commonly a service such as the Server service, or a local process such as Winlogon.exe or Services.exe.
+
+              The logon type field indicates the kind of logon that occurred. The most common types are 2
+              (interactive) and 3 (network).
+
+              The New Logon fields indicate the account for whom the new logon was created, i.e. the account that was
+              logged on.
+
+              The network fields indicate where a remote logon request originated. Workstation name is not always
+              available and may be left blank in some cases.
+
+              The impersonation level field indicates the extent to which a process in the logon session can
+              impersonate.
+
+              The authentication information fields provide detailed information about this specific logon request.
+              	- Logon GUID is a unique identifier that can be used to correlate this event with a KDC event.
+              	- Transited services indicate which intermediate services have participated in this logon request.
+              	- Package name indicates which sub-protocol was used among the NTLM protocols.
+              	- Key length indicates the length of the generated session key. This will be 0 if no session key was
+              requested.
+
+
+
+PS C:\Windows\system32> Mark 'Sim2_CleanupStart'
+Remove-Item "$startup\exp04_startup.cmd"
+Start-Sleep -Seconds 5
+Test-Path "$startup\exp04_startup.cmd"
+Get-ChildItem $startup -Force | Select-Object Name
+Get-PersistState "$sim2\Cleanup\After-State.txt"
+$norm = { param($p) Get-Content $p | Where-Object { $_ -notmatch '^Captured' } | ForEach-Object { ($_ -replace '\s+(Ready|Running|Disabled)\s*$','' -replace '-{2,}','--' -replace '\s+',' ').Trim() } | Where-Object { $_ } }
+$d = Compare-Object (& $norm "$root\Evidence\Pre-Experiment\Persistence-Baseline.txt") (& $norm "$sim2\Cleanup\After-State.txt")
+$result = if (-not $d) { "NO DIFFERENCES (task State ignored)" } else { $d | Out-String }
+$result | Out-File "$sim2\Cleanup\Baseline-Comparison.txt" -Encoding UTF8
+Get-Content "$sim2\Cleanup\Baseline-Comparison.txt"
+Remove-Item C:\Exp04\exp04_marker.txt
+Test-Path C:\Exp04\exp04_marker.txt
+$from = (GetMark 'Sim2_CleanupStart').AddSeconds(-5); $to = Get-Date
+Export-Evidence $from $to 'exp04_startup|exp04_marker' "$sim2\Cleanup" 'Cleanup'
+Stop-Transcript
+False
+
+Name
+----
+desktop.ini
+NO DIFFERENCES (task State ignored)
+False
+Sysmon           0 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-02-Startup-Folder\Cleanup\Sysmon-Cleanup.txt
+Security         0 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-02-Startup-Folder\Cleanup\Security-Cleanup.txt
+PowerShell-4104  1 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-02-Startup-Folder\Cleanup\PowerShell-4104-Cleanup.txt
+TaskScheduler    0 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-02-Startup-Folder\Cleanup\TaskScheduler-Cleanup.txt
+**********************
+Windows PowerShell transcript end
+End time: 20261119035808
+**********************

@@ -1,0 +1,92 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261119005923
+Username: DESKTOP-KJECTI5\Hassan
+RunAs User: DESKTOP-KJECTI5\Hassan
+Configuration Name: 
+Machine: DESKTOP-KJECTI5 (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 5328
+PSVersion: 5.1.19041.3803
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3803
+BuildVersion: 10.0.19041.3803
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-01-Registry-Run-Key\Execution\Sim1-Execution-and-Cleanup-Transcript.txt
+True
+19/11/2026  0:56:28.87 exp04_runkey.cmd
+
+Hash                                                             Path
+----                                                             ----
+F95A19FC7A7E592BA6219FFEB05B495E4BDE3B524E87A4AB71665E24DD3A726D C:\Exp04\exp04_marker.txt
+F95A19FC7A7E592BA6219FFEB05B495E4BDE3B524E87A4AB71665E24DD3A726D C:\Users\Hassan\Desktop\Experiment-04-Windows-Persi...
+
+
+PS C:\Windows\system32> $from = (GetMark 'Sim1_LogoffTime').AddMinutes(-1); $to = Get-Date
+Export-Evidence $from $to 'exp04_run' "$sim1\Execution" 'Execution'
+Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4624,4634,4647; StartTime=$from; EndTime=$to} -ErrorAction SilentlyContinue |
+  Where-Object { $PSItem.Message -match 'Hassan' } | Sort-Object TimeCreated |
+  Select-Object TimeCreated, Id, @{n='LogonType';e={ if ($PSItem.Message -match 'Logon Type:\s+(\d+)') { $Matches[1] } }} |
+  Tee-Object -Variable lg | Format-Table -AutoSize
+$lg | Format-Table -AutoSize | Out-File "$sim1\Execution\Logon-Logoff-Events.txt" -Encoding UTF8
+Sysmon           1 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-01-Registry-Run-Key\Execution\Sysmon-Execution.txt
+Security         1 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-01-Registry-Run-Key\Execution\Security-Execution.txt
+PowerShell-4104  0 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-01-Registry-Run-Key\Execution\PowerShell-4104-Execution.txt
+TaskScheduler    0 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-01-Registry-Run-Key\Execution\TaskScheduler-Execution.txt
+
+TimeCreated              Id LogonType
+-----------              -- ---------
+11/19/2026 12:55:30 AM 4647
+11/19/2026 12:55:50 AM 4624 2
+11/19/2026 12:55:50 AM 4624 2
+
+
+PS C:\Windows\system32> Mark 'Sim1_CleanupStart'
+reg delete "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v exp04_run /f
+Start-Sleep -Seconds 5
+reg query "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v exp04_run
+Get-PersistState "$sim1\Cleanup\After-State.txt"
+$a = Get-Content "$root\Evidence\Pre-Experiment\Persistence-Baseline.txt" | Where-Object { $PSItem -notmatch '^Captured' }
+$b = Get-Content "$sim1\Cleanup\After-State.txt" | Where-Object { $PSItem -notmatch '^Captured' }
+Compare-Object $a $b
+Remove-Item C:\Exp04\exp04_marker.txt
+Test-Path C:\Exp04\exp04_marker.txt
+$from = (GetMark 'Sim1_CleanupStart').AddSeconds(-5); $to = Get-Date
+Export-Evidence $from $to 'exp04_run|exp04_marker' "$sim1\Cleanup" 'Cleanup'
+Stop-Transcript
+The operation completed successfully.
+
+
+ERROR: The system was unable to find the specified registry key or value.
+
+InputObject                                                                                     SideIndicator
+-----------                                                                                     -------------
+TaskPath TaskName                                                                         State =>
+-------- --------                                                                         ----- =>
+\        MicrosoftEdgeUpdateTaskMachineCore                                             Running =>
+\        MicrosoftEdgeUpdateTaskMachineUA                                                 Ready =>
+\        npcapwatchdog                                                                    Ready =>
+\        OneDrive Reporting Task-S-1-5-21-1474060762-2629289704-2784916117-1001           Ready =>
+\        OneDrive Standalone Update Task-S-1-5-21-1474060762-2629289704-2784916117-1001   Ready =>
+\        OneDrive Startup Task-S-1-5-21-1474060762-2629289704-2784916117-1001             Ready =>
+TaskPath TaskName                                                                       State   <=
+-------- --------                                                                       -----   <=
+\        MicrosoftEdgeUpdateTaskMachineCore                                             Ready   <=
+\        MicrosoftEdgeUpdateTaskMachineUA                                               Ready   <=
+\        npcapwatchdog                                                                  Ready   <=
+\        OneDrive Reporting Task-S-1-5-21-1474060762-2629289704-2784916117-1001         Ready   <=
+\        OneDrive Standalone Update Task-S-1-5-21-1474060762-2629289704-2784916117-1001 Ready   <=
+\        OneDrive Startup Task-S-1-5-21-1474060762-2629289704-2784916117-1001           Ready   <=
+False
+Sysmon           3 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-01-Registry-Run-Key\Cleanup\Sysmon-Cleanup.txt
+Security         2 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-01-Registry-Run-Key\Cleanup\Security-Cleanup.txt
+PowerShell-4104  1 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-01-Registry-Run-Key\Cleanup\PowerShell-4104-Cleanup.txt
+TaskScheduler    0 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-01-Registry-Run-Key\Cleanup\TaskScheduler-Cleanup.txt
+**********************
+Windows PowerShell transcript end
+End time: 20261119010226
+**********************

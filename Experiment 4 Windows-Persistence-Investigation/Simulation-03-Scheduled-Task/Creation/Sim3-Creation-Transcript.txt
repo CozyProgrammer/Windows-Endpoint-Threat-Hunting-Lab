@@ -1,0 +1,120 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261119041743
+Username: DESKTOP-KJECTI5\Hassan
+RunAs User: DESKTOP-KJECTI5\Hassan
+Configuration Name: 
+Machine: DESKTOP-KJECTI5 (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 4996
+PSVersion: 5.1.19041.3803
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3803
+BuildVersion: 10.0.19041.3803
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-03-Scheduled-Task\Creation\Sim3-Creation-Transcript.txt
+ERROR: The system cannot find the file specified.
+False
+Sim2_CleanupStart=2026-11-19T03:57:37.4439237+05:00
+Sim3_GateDone=2026-11-19T04:16:04.1149103+05:00
+Sim3_BeforeStart=2026-11-19T04:17:43.8288643+05:00
+PS C:\Windows\system32> Mark 'Sim3_CreateStart'
+schtasks /create /tn exp04_task /tr "C:\Exp04\exp04_task.cmd" /sc onlogon /f
+Start-Sleep -Seconds 5
+schtasks /query /tn exp04_task
+schtasks /query /tn exp04_task /xml | Out-File "$sim3\Creation\Task-XML.txt" -Encoding UTF8
+Get-PersistState "$sim3\Creation\State-After-Creation.txt"
+$from = (GetMark 'Sim3_CreateStart').AddSeconds(-5); $to = Get-Date
+Export-Evidence $from $to 'exp04_task' "$sim3\Creation" 'Creation'
+SUCCESS: The scheduled task "exp04_task" has successfully been created.
+
+Folder: \
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+exp04_task                               N/A                    Ready
+Sysmon           4 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-03-Scheduled-Task\Creation\Sysmon-Creation.txt
+Security         4 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-03-Scheduled-Task\Creation\Security-Creation.txt
+PowerShell-4104  1 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-03-Scheduled-Task\Creation\PowerShell-4104-Creation.txt
+TaskScheduler    2 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-03-Scheduled-Task\Creation\TaskScheduler-Creation.txt
+PS C:\Windows\system32> Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4698; StartTime=(Get-Date).AddMinutes(-20)} | Where-Object { $PSItem.Message -match 'exp04_task' } | Format-List TimeCreated, Id, Message
+
+
+TimeCreated : 11/19/2026 4:19:08 AM
+Id          : 4698
+Message     : A scheduled task was created.
+
+              Subject:
+              	Security ID:		S-1-5-21-1474060762-2629289704-2784916117-1001
+              	Account Name:		Hassan
+              	Account Domain:		DESKTOP-KJECTI5
+              	Logon ID:		0x79E55C
+
+              Task Information:
+              	Task Name: 		\exp04_task
+              	Task Content: 		<?xml version="1.0" encoding="UTF-16"?>
+              <Task version="1.2" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
+                <RegistrationInfo>
+                  <Date>2026-11-19T04:19:07</Date>
+                  <Author>DESKTOP-KJECTI5\Hassan</Author>
+                  <URI>\exp04_task</URI>
+                </RegistrationInfo>
+                <Triggers>
+                  <LogonTrigger>
+                    <StartBoundary>2026-11-19T04:19:00</StartBoundary>
+                    <Enabled>true</Enabled>
+                  </LogonTrigger>
+                </Triggers>
+                <Settings>
+                  <MultipleInstancesPolicy>IgnoreNew</MultipleInstancesPolicy>
+                  <DisallowStartIfOnBatteries>true</DisallowStartIfOnBatteries>
+                  <StopIfGoingOnBatteries>true</StopIfGoingOnBatteries>
+                  <AllowHardTerminate>true</AllowHardTerminate>
+                  <StartWhenAvailable>false</StartWhenAvailable>
+                  <RunOnlyIfNetworkAvailable>false</RunOnlyIfNetworkAvailable>
+                  <IdleSettings>
+                    <Duration>PT10M</Duration>
+                    <WaitTimeout>PT1H</WaitTimeout>
+                    <StopOnIdleEnd>true</StopOnIdleEnd>
+                    <RestartOnIdle>false</RestartOnIdle>
+                  </IdleSettings>
+                  <AllowStartOnDemand>true</AllowStartOnDemand>
+                  <Enabled>true</Enabled>
+                  <Hidden>false</Hidden>
+                  <RunOnlyIfIdle>false</RunOnlyIfIdle>
+                  <WakeToRun>false</WakeToRun>
+                  <ExecutionTimeLimit>PT72H</ExecutionTimeLimit>
+                  <Priority>7</Priority>
+                </Settings>
+                <Actions Context="Author">
+                  <Exec>
+                    <Command>C:\Exp04\exp04_task.cmd</Command>
+                  </Exec>
+                </Actions>
+                <Principals>
+                  <Principal id="Author">
+                    <UserId>DESKTOP-KJECTI5\Hassan</UserId>
+                    <LogonType>InteractiveToken</LogonType>
+                    <RunLevel>LeastPrivilege</RunLevel>
+                  </Principal>
+                </Principals>
+              </Task>
+
+              Other Information:
+              	ProcessCreationTime: 		10696049115010849
+              	ClientProcessId: 			5684
+              	ParentProcessId: 			4996
+              	FQDN: 		0
+
+
+
+
+PS C:\Windows\system32> Mark 'Sim3_LogoffTime'
+Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261119042204
+**********************

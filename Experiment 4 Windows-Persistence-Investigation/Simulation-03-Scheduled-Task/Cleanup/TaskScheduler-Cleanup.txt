@@ -1,0 +1,9 @@
+﻿
+
+TimeCreated : 11/19/2026 4:31:01 AM
+LogName     : Microsoft-Windows-TaskScheduler/Operational
+Id          : 141
+Message     : User "DESKTOP-KJECTI5\Hassan"  deleted Task Scheduler task "\exp04_task"
+
+
+

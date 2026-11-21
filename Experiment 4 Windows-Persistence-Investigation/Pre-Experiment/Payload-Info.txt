@@ -1,0 +1,16 @@
+﻿
+
+Hash : 8E75CB231B2ADB0A190541ECF51FF7303BC4FEADFEA0684EB158D0B5F6CA4F02
+Path : C:\Exp04\exp04_runkey.cmd
+
+Hash : 8E75CB231B2ADB0A190541ECF51FF7303BC4FEADFEA0684EB158D0B5F6CA4F02
+Path : C:\Exp04\exp04_startup.cmd
+
+Hash : 8E75CB231B2ADB0A190541ECF51FF7303BC4FEADFEA0684EB158D0B5F6CA4F02
+Path : C:\Exp04\exp04_task.cmd
+
+
+
+exp04_runkey.cmd: @echo %date% %time% %~nx0 >> C:\Exp04\exp04_marker.txt
+exp04_startup.cmd: @echo %date% %time% %~nx0 >> C:\Exp04\exp04_marker.txt
+exp04_task.cmd: @echo %date% %time% %~nx0 >> C:\Exp04\exp04_marker.txt

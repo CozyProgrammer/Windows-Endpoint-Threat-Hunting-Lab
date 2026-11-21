@@ -1,0 +1,18 @@
+﻿
+
+TimeCreated : 11/19/2026 3:40:17 AM
+LogName     : Microsoft-Windows-Sysmon/Operational
+Id          : 11
+Message     : File created:
+              RuleName: T1023
+              UtcTime: 2026-11-18 22:40:16.998
+              ProcessGuid: {9be3f2bc-2710-6afe-3101-000000002600}
+              ProcessId: 5712
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              TargetFilename: C:\Users\Hassan\AppData\Roaming\Microsoft\Windows\Start 
+              Menu\Programs\Startup\exp04_startup.cmd
+              CreationUtcTime: 2026-11-18 22:40:16.998
+              User: DESKTOP-KJECTI5\Hassan
+
+
+

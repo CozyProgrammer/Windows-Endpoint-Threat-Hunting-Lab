@@ -1,0 +1,126 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261119042544
+Username: DESKTOP-KJECTI5\Hassan
+RunAs User: DESKTOP-KJECTI5\Hassan
+Configuration Name: 
+Machine: DESKTOP-KJECTI5 (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 8216
+PSVersion: 5.1.19041.3803
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3803
+BuildVersion: 10.0.19041.3803
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-03-Scheduled-Task\Execution\Sim3-Execution-and-Cleanup-Transcript.txt
+True
+19/11/2026  4:23:19.70 exp04_task.cmd
+
+Hash                                                             Path
+----                                                             ----
+7C3837C4A1A693D06A022261A15EFAE934B1F4D18C49A1B152484F753D7E0429 C:\Exp04\exp04_marker.txt
+7C3837C4A1A693D06A022261A15EFAE934B1F4D18C49A1B152484F753D7E0429 C:\Users\Hassan\Desktop\Experiment-04-Windows-Persi...
+
+
+Sysmon           1 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-03-Scheduled-Task\Execution\Sysmon-Execution.txt
+Security         1 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-03-Scheduled-Task\Execution\Security-Execution.txt
+PowerShell-4104  1 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-03-Scheduled-Task\Execution\PowerShell-4104-Execution.txt
+TaskScheduler    6 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-03-Scheduled-Task\Execution\TaskScheduler-Execution.txt
+
+TimeCreated             Id LogonType
+-----------             -- ---------
+11/19/2026 4:22:23 AM 4647
+11/19/2026 4:22:38 AM 4624 2
+11/19/2026 4:22:38 AM 4624 2
+
+
+PS C:\Windows\system32> Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-Sysmon/Operational'; Id=1; StartTime=(Get-Date).AddMinutes(-20)} | Where-Object { $PSItem.Message -match 'exp04_task.cmd' } | Format-List TimeCreated, Id, Message
+
+
+TimeCreated : 11/19/2026 4:22:43 AM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-18 23:22:43.812
+              ProcessGuid: {9be3f2bc-3343-6afe-d518-000000002600}
+              ProcessId: 5988
+              Image: C:\Windows\System32\cmd.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Windows Command Processor
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: Cmd.Exe
+              CommandLine: C:\Windows\SYSTEM32\cmd.exe /c ""C:\Exp04\exp04_task.cmd""
+              CurrentDirectory: C:\Windows\system32\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-333e-6afe-3fb2-1c0100000000}
+              LogonId: 0x11CB23F
+              TerminalSessionId: 3
+              IntegrityLevel: Medium
+              Hashes: MD5=CB6CD09F6A25744A8FA6E4B3E4D260C5,SHA256=265B69033CEA7A9F8214A34CD9B17912909AF46C7A47395DD7BB893A24507E59,IMPHASH=272245E2988E1E430500B852C4FB5E18
+              ParentProcessGuid: {9be3f2bc-25ff-6afe-1900-000000002600}
+              ParentProcessId: 1160
+              ParentImage: C:\Windows\System32\svchost.exe
+              ParentCommandLine: C:\Windows\system32\svchost.exe -k netsvcs -p -s Schedule
+              ParentUser: NT AUTHORITY\SYSTEM
+
+TimeCreated : 11/19/2026 4:19:05 AM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-18 23:19:05.321
+              ProcessGuid: {9be3f2bc-3269-6afe-2117-000000002600}
+              ProcessId: 5684
+              Image: C:\Windows\System32\schtasks.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Task Scheduler Configuration Tool
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: schtasks.exe
+              CommandLine: "C:\Windows\system32\schtasks.exe" /create /tn exp04_task /tr C:\Exp04\exp04_task.cmd /sc onlogon /f
+              CurrentDirectory: C:\Windows\system32\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-2b4f-6afe-5ce5-790000000000}
+              LogonId: 0x79E55C
+              TerminalSessionId: 2
+              IntegrityLevel: High
+              Hashes: MD5=D4DA03B7BB20B7E4F1B762A365D4DD4F,SHA256=9A80453518078BADF0679B0CF30F50A83163E5264A2665C6052CC27F168C50F2,IMPHASH=ECCE05491F2E8F279F4790BCB1318C05
+              ParentProcessGuid: {9be3f2bc-30e8-6afe-1114-000000002600}
+              ParentProcessId: 4996
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+
+
+PS C:\Windows\system32> Mark 'Sim3_CleanupStart'
+schtasks /delete /tn exp04_task /f
+Start-Sleep -Seconds 5
+schtasks /query /tn exp04_task
+Get-PersistState "$sim3\Cleanup\After-State.txt"
+$norm = { param($p) Get-Content $p | Where-Object { $_ -notmatch '^Captured' } | ForEach-Object { ($_ -replace '\s+(Ready|Running|Disabled)\s*$','' -replace '-{2,}','--' -replace '\s+',' ').Trim() } | Where-Object { $_ } }
+$d = Compare-Object (& $norm "$root\Evidence\Pre-Experiment\Persistence-Baseline.txt") (& $norm "$sim3\Cleanup\After-State.txt")
+$result = if (-not $d) { "NO DIFFERENCES (task State ignored)" } else { $d | Out-String }
+$result | Out-File "$sim3\Cleanup\Baseline-Comparison.txt" -Encoding UTF8
+Get-Content "$sim3\Cleanup\Baseline-Comparison.txt"
+Remove-Item C:\Exp04\exp04_marker.txt
+Test-Path C:\Exp04\exp04_marker.txt
+$from = (GetMark 'Sim3_CleanupStart').AddSeconds(-5); $to = Get-Date
+Export-Evidence $from $to 'exp04_task|exp04_marker' "$sim3\Cleanup" 'Cleanup'
+Stop-Transcript
+SUCCESS: The scheduled task "exp04_task" was successfully deleted.
+ERROR: The system cannot find the file specified.
+NO DIFFERENCES (task State ignored)
+False
+Sysmon           2 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-03-Scheduled-Task\Cleanup\Sysmon-Cleanup.txt
+Security         3 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-03-Scheduled-Task\Cleanup\Security-Cleanup.txt
+PowerShell-4104  1 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-03-Scheduled-Task\Cleanup\PowerShell-4104-Cleanup.txt
+TaskScheduler    1 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-03-Scheduled-Task\Cleanup\TaskScheduler-Cleanup.txt
+**********************
+Windows PowerShell transcript end
+End time: 20261119043115
+**********************

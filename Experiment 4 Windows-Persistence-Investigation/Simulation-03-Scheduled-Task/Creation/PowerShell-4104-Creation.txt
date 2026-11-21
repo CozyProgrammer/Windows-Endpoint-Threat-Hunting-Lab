@@ -1,0 +1,20 @@
+﻿
+
+TimeCreated : 11/19/2026 4:19:04 AM
+LogName     : Microsoft-Windows-PowerShell/Operational
+Id          : 4104
+Message     : Creating Scriptblock text (1 of 1):
+              Mark 'Sim3_CreateStart'
+              schtasks /create /tn exp04_task /tr "C:\Exp04\exp04_task.cmd" /sc onlogon /f
+              Start-Sleep -Seconds 5
+              schtasks /query /tn exp04_task
+              schtasks /query /tn exp04_task /xml | Out-File "$sim3\Creation\Task-XML.txt" -Encoding UTF8
+              Get-PersistState "$sim3\Creation\State-After-Creation.txt"
+              $from = (GetMark 'Sim3_CreateStart').AddSeconds(-5); $to = Get-Date
+              Export-Evidence $from $to 'exp04_task' "$sim3\Creation" 'Creation'
+              
+              ScriptBlock ID: 66427ba6-ffb5-4569-8bf5-1e7e5db58683
+              Path: 
+
+
+

@@ -1,0 +1,83 @@
+﻿
+
+TimeCreated : 11/18/2026 9:47:44 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-18 16:47:44.647
+              ProcessGuid: {9be3f2bc-d6b0-6afd-ac0a-000000002500}
+              ProcessId: 5276
+              Image: C:\Windows\System32\reg.exe
+              FileVersion: 10.0.19041.1 (WinBuild.160101.0800)
+              Description: Registry Console Tool
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: reg.exe
+              CommandLine: "C:\Windows\system32\reg.exe" add HKCU\Software\Microsoft\Windows\CurrentVersion\Run /v exp04_gate_reg /t REG_SZ /d "cmd.exe /c exit" /f
+              CurrentDirectory: C:\Windows\system32\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-d0b5-6afd-90aa-030000000000}
+              LogonId: 0x3AA90
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=227F63E1D9008B36BDBCC4B397780BE4,SHA256=C0E25B1F9B22DE445298C1E96DDFCEAD265CA030FA6626F61A4A4786CC4A3B7D,IMPHASH=BE482BE427FE212CFEF2CDA0E61F19AC
+              ParentProcessGuid: {9be3f2bc-d512-6afd-6a07-000000002500}
+              ParentProcessId: 5000
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+TimeCreated : 11/18/2026 9:47:44 PM
+Id          : 13
+Message     : Registry value set:
+              RuleName: T1060,RunKey
+              EventType: SetValue
+              UtcTime: 2026-11-18 16:47:44.899
+              ProcessGuid: {9be3f2bc-d6b0-6afd-ac0a-000000002500}
+              ProcessId: 5276
+              Image: C:\Windows\system32\reg.exe
+              TargetObject: HKU\S-1-5-21-1474060762-2629289704-2784916117-1001\Software\Microsoft\Windows\CurrentVersion\Run\exp04_gate_reg
+              Details: cmd.exe /c exit
+              User: DESKTOP-KJECTI5\Hassan
+
+TimeCreated : 11/18/2026 9:47:45 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-18 16:47:45.198
+              ProcessGuid: {9be3f2bc-d6b1-6afd-b00a-000000002500}
+              ProcessId: 7980
+              Image: C:\Windows\System32\reg.exe
+              FileVersion: 10.0.19041.1 (WinBuild.160101.0800)
+              Description: Registry Console Tool
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: reg.exe
+              CommandLine: "C:\Windows\system32\reg.exe" delete HKCU\Software\Microsoft\Windows\CurrentVersion\Run /v exp04_gate_reg /f
+              CurrentDirectory: C:\Windows\system32\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-d0b5-6afd-90aa-030000000000}
+              LogonId: 0x3AA90
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=227F63E1D9008B36BDBCC4B397780BE4,SHA256=C0E25B1F9B22DE445298C1E96DDFCEAD265CA030FA6626F61A4A4786CC4A3B7D,IMPHASH=BE482BE427FE212CFEF2CDA0E61F19AC
+              ParentProcessGuid: {9be3f2bc-d512-6afd-6a07-000000002500}
+              ParentProcessId: 5000
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+TimeCreated : 11/18/2026 9:47:45 PM
+Id          : 12
+Message     : Registry object added or deleted:
+              RuleName: T1060,RunKey
+              EventType: DeleteValue
+              UtcTime: 2026-11-18 16:47:45.354
+              ProcessGuid: {9be3f2bc-d6b1-6afd-b00a-000000002500}
+              ProcessId: 7980
+              Image: C:\Windows\system32\reg.exe
+              TargetObject: HKU\S-1-5-21-1474060762-2629289704-2784916117-1001\Software\Microsoft\Windows\CurrentVersion\Run\exp04_gate_reg
+              User: DESKTOP-KJECTI5\Hassan
+
+
+

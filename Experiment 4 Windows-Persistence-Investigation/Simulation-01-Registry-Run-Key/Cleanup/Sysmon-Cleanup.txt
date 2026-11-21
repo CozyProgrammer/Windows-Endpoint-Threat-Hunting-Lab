@@ -1,0 +1,78 @@
+﻿
+
+TimeCreated : 11/19/2026 1:02:12 AM
+LogName     : Microsoft-Windows-Sysmon/Operational
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-18 20:02:11.966
+              ProcessGuid: {9be3f2bc-0443-6afe-0f2b-000000002500}
+              ProcessId: 4612
+              Image: C:\Windows\System32\reg.exe
+              FileVersion: 10.0.19041.1 (WinBuild.160101.0800)
+              Description: Registry Console Tool
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: reg.exe
+              CommandLine: "C:\Windows\system32\reg.exe" delete HKCU\Software\Microsoft\Windows\CurrentVersion\Run /v 
+              exp04_run /f
+              CurrentDirectory: C:\Windows\system32\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-02c6-6afe-2a4d-810100000000}
+              LogonId: 0x1814D2A
+              TerminalSessionId: 2
+              IntegrityLevel: High
+              Hashes: MD5=227F63E1D9008B36BDBCC4B397780BE4,SHA256=C0E25B1F9B22DE445298C1E96DDFCEAD265CA030FA6626F61A4A4
+              786CC4A3B7D,IMPHASH=BE482BE427FE212CFEF2CDA0E61F19AC
+              ParentProcessGuid: {9be3f2bc-0378-6afe-6d29-000000002500}
+              ParentProcessId: 5328
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+TimeCreated : 11/19/2026 1:02:12 AM
+LogName     : Microsoft-Windows-Sysmon/Operational
+Id          : 12
+Message     : Registry object added or deleted:
+              RuleName: T1060,RunKey
+              EventType: DeleteValue
+              UtcTime: 2026-11-18 20:02:12.072
+              ProcessGuid: {9be3f2bc-0443-6afe-0f2b-000000002500}
+              ProcessId: 4612
+              Image: C:\Windows\system32\reg.exe
+              TargetObject: HKU\S-1-5-21-1474060762-2629289704-2784916117-1001\Software\Microsoft\Windows\CurrentVersio
+              n\Run\exp04_run
+              User: DESKTOP-KJECTI5\Hassan
+
+TimeCreated : 11/19/2026 1:02:17 AM
+LogName     : Microsoft-Windows-Sysmon/Operational
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-18 20:02:17.102
+              ProcessGuid: {9be3f2bc-0449-6afe-1f2b-000000002500}
+              ProcessId: 8988
+              Image: C:\Windows\System32\reg.exe
+              FileVersion: 10.0.19041.1 (WinBuild.160101.0800)
+              Description: Registry Console Tool
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: reg.exe
+              CommandLine: "C:\Windows\system32\reg.exe" query HKCU\Software\Microsoft\Windows\CurrentVersion\Run /v 
+              exp04_run
+              CurrentDirectory: C:\Windows\system32\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-02c6-6afe-2a4d-810100000000}
+              LogonId: 0x1814D2A
+              TerminalSessionId: 2
+              IntegrityLevel: High
+              Hashes: MD5=227F63E1D9008B36BDBCC4B397780BE4,SHA256=C0E25B1F9B22DE445298C1E96DDFCEAD265CA030FA6626F61A4A4
+              786CC4A3B7D,IMPHASH=BE482BE427FE212CFEF2CDA0E61F19AC
+              ParentProcessGuid: {9be3f2bc-0378-6afe-6d29-000000002500}
+              ParentProcessId: 5328
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+
+

@@ -1,0 +1,64 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261119003916
+Username: DESKTOP-KJECTI5\Hassan
+RunAs User: DESKTOP-KJECTI5\Hassan
+Configuration Name: 
+Machine: DESKTOP-KJECTI5 (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 1964
+PSVersion: 5.1.19041.3803
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3803
+BuildVersion: 10.0.19041.3803
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-01-Registry-Run-Key\Creation\Sim1-Creation-Transcript.txt
+
+
+ERROR: The system was unable to find the specified registry key or value.
+False
+Sim1_BeforeStart=2026-11-19T00:39:16.6860926+05:00
+PS C:\Windows\system32> Mark 'Sim1_CreateStart'
+reg add "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v exp04_run /t REG_SZ /d "C:\Exp04\exp04_runkey.cmd" /f
+Start-Sleep -Seconds 5
+reg query "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v exp04_run
+reg query "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" | Out-File "$sim1\Creation\RunKey-After-Creation.txt" -Encoding UTF8
+Get-PersistState "$sim1\Creation\State-After-Creation.txt"
+$from = (GetMark 'Sim1_CreateStart').AddSeconds(-5); $to = Get-Date
+Export-Evidence $from $to 'exp04_run' "$sim1\Creation" 'Creation'
+The operation completed successfully.
+
+HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run
+    exp04_run    REG_SZ    C:\Exp04\exp04_runkey.cmd
+Sysmon           3 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-01-Registry-Run-Key\Creation\Sysmon-Creation.txt
+Security         2 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-01-Registry-Run-Key\Creation\Security-Creation.txt
+PowerShell-4104  1 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-01-Registry-Run-Key\Creation\PowerShell-4104-Creation.txt
+TaskScheduler    0 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-01-Registry-Run-Key\Creation\TaskScheduler-Creation.txt
+PS C:\Windows\system32> Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-Sysmon/Operational'; Id=13; StartTime=(Get-Date).AddHours(-2)} | Where-Object { $PSItem.Message -match 'exp04_run' } | Format-List TimeCreated, Message
+
+
+TimeCreated : 11/19/2026 12:42:35 AM
+Message     : Registry value set:
+              RuleName: T1060,RunKey
+              EventType: SetValue
+              UtcTime: 2026-11-18 19:42:35.888
+              ProcessGuid: {9be3f2bc-ffab-6afd-7521-000000002500}
+              ProcessId: 8496
+              Image: C:\Windows\system32\reg.exe
+              TargetObject: HKU\S-1-5-21-1474060762-2629289704-2784916117-1001\Software\Microsoft\Windows\CurrentVersio
+              n\Run\exp04_run
+              Details: C:\Exp04\exp04_runkey.cmd
+              User: DESKTOP-KJECTI5\Hassan
+
+
+
+PS C:\Windows\system32> Mark 'Sim1_LogoffTime'
+Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261119005445
+**********************

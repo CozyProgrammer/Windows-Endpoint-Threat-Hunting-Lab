@@ -1,0 +1,422 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261118213721
+Username: DESKTOP-KJECTI5\Hassan
+RunAs User: DESKTOP-KJECTI5\Hassan
+Configuration Name: 
+Machine: DESKTOP-KJECTI5 (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 736
+PSVersion: 5.1.19041.3803
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3803
+BuildVersion: 10.0.19041.3803
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Pre-Experiment\Pre-Experiment-Transcript.txt
+PS C:\Windows\system32> @'
+$root = "$env:USERPROFILE\Desktop\Experiment-04-Windows-Persistence-Investigation"
+function Get-PersistState($out) {
+  & {
+    "Captured: " + (Get-Date).ToString('o')
+    "=== HKCU Run ==="; reg query "HKCU\Software\Microsoft\Windows\CurrentVersion\Run"
+    "=== HKLM Run ==="; reg query "HKLM\Software\Microsoft\Windows\CurrentVersion\Run"
+    "=== User Startup Folder ==="; Get-ChildItem "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Startup" -Force | Select-Object Name
+    "=== All Users Startup Folder ==="; Get-ChildItem "$env:ProgramData\Microsoft\Windows\Start Menu\Programs\Startup" -Force | Select-Object Name
+    "=== Scheduled Tasks (non-Microsoft) ==="; Get-ScheduledTask | Where-Object { $PSItem.TaskPath -notlike '\Microsoft\*' } | Select-Object TaskPath, TaskName, State | Format-Table -AutoSize
+  } | Out-File $out -Encoding UTF8 -Width 200
+}
+'@ | Set-Content "$root\Logs\helpers.ps1" -Encoding UTF8
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
+. "$root\Logs\helpers.ps1"
+PS C:\Windows\system32> & {
+  "=== Windows ==="; Get-ComputerInfo | Select-Object WindowsProductName, WindowsVersion, OsBuildNumber | Format-List
+  "=== PowerShell ==="; $PSVersionTable.PSVersion
+  "=== Date and time zone ==="; Get-Date; Get-TimeZone | Select-Object Id, DisplayName
+  "=== User ==="; whoami
+  "=== Network ==="; ipconfig | Select-String 'IPv4'
+} | Out-File "$root\Evidence\Pre-Experiment\Lab-Configuration.txt" -Encoding UTF8
+Get-Content "$root\Evidence\Pre-Experiment\Lab-Configuration.txt"
+=== Windows ===
+
+
+WindowsProductName : Windows 10 Pro N
+WindowsVersion     : 2009
+OsBuildNumber      : 19045
+
+
+
+=== PowerShell ===
+
+Major  Minor  Build  Revision
+-----  -----  -----  --------
+5      1      19041  3803
+=== Date and time zone ===
+
+DisplayHint : DateTime
+Date        : 11/18/2026 12:00:00 AM
+Day         : 18
+DayOfWeek   : Wednesday
+DayOfYear   : 322
+Hour        : 21
+Kind        : Local
+Millisecond : 933
+Minute      : 38
+Month       : 11
+Second      : 44
+Ticks       : 639306347249338616
+TimeOfDay   : 21:38:44.9338616
+Year        : 2026
+DateTime    : Wednesday, November 18, 2026 9:38:44 PM
+
+
+Id          : Pakistan Standard Time
+DisplayName : (UTC+05:00) Islamabad, Karachi
+
+=== User ===
+desktop-kjecti5\hassan
+=== Network ===
+
+IgnoreCase : True
+LineNumber : 9
+Line       :    IPv4 Address. . . . . . . . . . . : 192.168.56.101
+Filename   : InputStream
+Path       : InputStream
+Pattern    : IPv4
+Context    :
+Matches    : {0}
+
+
+
+PS C:\Windows\system32> Get-Service Sysmon64
+sysmon64.exe -c | Out-File "$root\Evidence\Pre-Experiment\Sysmon-Configuration.txt" -Encoding UTF8
+Select-String -Path "$root\Evidence\Pre-Experiment\Sysmon-Configuration.txt" -Pattern 'Config hash','Service name','CurrentVersion\\Run','\\Startup\\','system32\\Tasks'\
+
+Status   Name               DisplayName
+------   ----               -----------
+Running  Sysmon64           Sysmon64
+PS C:\Windows\system32> TerminatingError(Select-String): "A positional parameter cannot be found that accepts argument '\'."
+Select-String : A positional parameter cannot be found that accepts argument '\'.
+At line:3 char:1
++ Select-String -Path "$root\Evidence\Pre-Experiment\Sysmon-Configurati ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Select-String], ParameterBindingException
+    + FullyQualifiedErrorId : PositionalParameterNotFound,Microsoft.PowerShell.Commands.SelectStringCommand
+Select-String : A positional parameter cannot be found that accepts argument '\'.
+At line:3 char:1
++ Select-String -Path "$root\Evidence\Pre-Experiment\Sysmon-Configurati ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Select-String], ParameterBindingException
+    + FullyQualifiedErrorId : PositionalParameterNotFound,Microsoft.PowerShell.Commands.SelectStringCommand
+
+
+
+**********************
+Windows PowerShell transcript start
+Start time: 20261118214101
+Username: DESKTOP-KJECTI5\Hassan
+RunAs User: DESKTOP-KJECTI5\Hassan
+Configuration Name: 
+Machine: DESKTOP-KJECTI5 (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 5000
+PSVersion: 5.1.19041.3803
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3803
+BuildVersion: 10.0.19041.3803
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Pre-Experiment\Pre-Experiment-Transcript.txt
+PS C:\Windows\system32> @'
+$root = "$env:USERPROFILE\Desktop\Experiment-04-Windows-Persistence-Investigation"
+function Get-PersistState($out) {
+  & {
+    "Captured: " + (Get-Date).ToString('o')
+    "=== HKCU Run ==="; reg query "HKCU\Software\Microsoft\Windows\CurrentVersion\Run"
+    "=== HKLM Run ==="; reg query "HKLM\Software\Microsoft\Windows\CurrentVersion\Run"
+    "=== User Startup Folder ==="; Get-ChildItem "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Startup" -Force | Select-Object Name
+    "=== All Users Startup Folder ==="; Get-ChildItem "$env:ProgramData\Microsoft\Windows\Start Menu\Programs\Startup" -Force | Select-Object Name
+    "=== Scheduled Tasks (non-Microsoft) ==="; Get-ScheduledTask | Where-Object { $PSItem.TaskPath -notlike '\Microsoft\*' } | Select-Object TaskPath, TaskName, State | Format-Table -AutoSize
+  } | Out-File $out -Encoding UTF8 -Width 200
+}
+'@ | Set-Content "$root\Logs\helpers.ps1" -Encoding UTF8
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
+. "$root\Logs\helpers.ps1"
+PS C:\Windows\system32> & {
+  "=== Windows ==="; Get-ComputerInfo | Select-Object WindowsProductName, WindowsVersion, OsBuildNumber | Format-List
+  "=== PowerShell ==="; $PSVersionTable.PSVersion
+  "=== Date and time zone ==="; Get-Date; Get-TimeZone | Select-Object Id, DisplayName
+  "=== User ==="; whoami
+  "=== Network ==="; ipconfig | Select-String 'IPv4'
+} | Out-File "$root\Evidence\Pre-Experiment\Lab-Configuration.txt" -Encoding UTF8
+Get-Content "$root\Evidence\Pre-Experiment\Lab-Configuration.txt"
+=== Windows ===
+
+
+WindowsProductName : Windows 10 Pro N
+WindowsVersion     : 2009
+OsBuildNumber      : 19045
+
+
+
+=== PowerShell ===
+
+Major  Minor  Build  Revision
+-----  -----  -----  --------
+5      1      19041  3803
+=== Date and time zone ===
+
+DisplayHint : DateTime
+Date        : 11/18/2026 12:00:00 AM
+Day         : 18
+DayOfWeek   : Wednesday
+DayOfYear   : 322
+Hour        : 21
+Kind        : Local
+Millisecond : 536
+Minute      : 41
+Month       : 11
+Second      : 25
+Ticks       : 639306348855365822
+TimeOfDay   : 21:41:25.5365822
+Year        : 2026
+DateTime    : Wednesday, November 18, 2026 9:41:25 PM
+
+
+Id          : Pakistan Standard Time
+DisplayName : (UTC+05:00) Islamabad, Karachi
+
+=== User ===
+desktop-kjecti5\hassan
+=== Network ===
+
+IgnoreCase : True
+LineNumber : 9
+Line       :    IPv4 Address. . . . . . . . . . . : 192.168.56.101
+Filename   : InputStream
+Path       : InputStream
+Pattern    : IPv4
+Context    :
+Matches    : {0}
+
+
+
+PS C:\Windows\system32> Get-Service Sysmon64
+sysmon64.exe -c | Out-File "$root\Evidence\Pre-Experiment\Sysmon-Configuration.txt" -Encoding UTF8
+Select-String -Path "$root\Evidence\Pre-Experiment\Sysmon-Configuration.txt" -Pattern 'Config hash','Service name','CurrentVersion\\Run','\\Startup\\','system32\\Tasks'
+
+Status   Name               DisplayName
+------   ----               -----------
+Running  Sysmon64           Sysmon64
+
+
+PS C:\Windows\system32> # 5a. Save the current state first
+auditpol /get /category:* | Out-File "$root\Evidence\Pre-Experiment\Audit-Policy-Before-Changes.txt" -Encoding UTF8
+wevtutil gl Microsoft-Windows-TaskScheduler/Operational | Out-File "$root\Evidence\Pre-Experiment\TaskScheduler-Log-Before.txt" -Encoding UTF8
+
+# 5b. Make the changes
+wevtutil sl Microsoft-Windows-TaskScheduler/Operational /e:true
+auditpol /set /subcategory:"Other Object Access Events" /success:enable /failure:enable
+auditpol /set /subcategory:"Process Creation" /success:enable
+auditpol /set /subcategory:"Logon" /success:enable /failure:enable
+auditpol /set /subcategory:"Logoff" /success:enable
+reg add "HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\Audit" /v ProcessCreationIncludeCmdLine_Enabled /t REG_DWORD /d 1 /f
+
+# 5c. Save the state after
+auditpol /get /category:* | Out-File "$root\Evidence\Pre-Experiment\Audit-Policy.txt" -Encoding UTF8
+wevtutil gl Microsoft-Windows-TaskScheduler/Operational | Out-File "$root\Evidence\Pre-Experiment\TaskScheduler-Log-After.txt" -Encoding UTF8
+
+# 5d. Verify (screenshot this)
+wevtutil gl Microsoft-Windows-TaskScheduler/Operational | findstr /i "enabled"
+auditpol /get /subcategory:"Process Creation"
+auditpol /get /subcategory:"Other Object Access Events"
+auditpol /get /subcategory:"Logon"
+auditpol /get /subcategory:"Logoff"
+reg query "HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\Audit" /v ProcessCreationIncludeCmdLine_Enabled
+wevtutil gl Security | findstr /i "maxSize"
+
+The command was successfully executed.
+The command was successfully executed.
+The command was successfully executed.
+The command was successfully executed.
+The operation completed successfully.
+enabled: true
+System audit policy
+Category/Subcategory                      Setting
+Detailed Tracking
+  Process Creation                        Success
+System audit policy
+Category/Subcategory                      Setting
+Object Access
+  Other Object Access Events              Success and Failure
+System audit policy
+Category/Subcategory                      Setting
+Logon/Logoff
+  Logon                                   Success and Failure
+System audit policy
+Category/Subcategory                      Setting
+Logon/Logoff
+  Logoff                                  Success
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\Audit
+    ProcessCreationIncludeCmdLine_Enabled    REG_DWORD    0x1
+  maxSize: 20971520
+PS C:\Windows\system32> wevtutil sl Security /ms:104857600
+
+PS C:\Windows\system32> $t0 = Get-Date
+reg add "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v exp04_gate_reg /t REG_SZ /d "cmd.exe /c exit" /f
+reg delete "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v exp04_gate_reg /f
+Start-Sleep -Seconds 3
+Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-Sysmon/Operational'; Id=1,12,13; StartTime=$t0} |
+  Where-Object { $PSItem.Message -match 'exp04_gate_reg' } | Sort-Object TimeCreated |
+  Tee-Object -Variable gate1 | Format-Table TimeCreated, Id -AutoSize
+$gate1 | Format-List TimeCreated, Id, Message | Out-File "$root\Evidence\Pre-Experiment\Gate-Sysmon-Registry.txt" -Encoding UTF8
+The operation completed successfully.
+The operation completed successfully.
+
+TimeCreated           Id
+-----------           --
+11/18/2026 9:47:44 PM  1
+11/18/2026 9:47:44 PM 13
+11/18/2026 9:47:45 PM  1
+11/18/2026 9:47:45 PM 12
+
+
+PS C:\Windows\system32> $t0 = Get-Date
+cmd.exe /c "echo exp04_gate_4688"
+Start-Sleep -Seconds 3
+Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4688; StartTime=$t0} |
+  Where-Object { $PSItem.Message -match 'exp04_gate_4688' } |
+  Tee-Object -Variable gate2 | Format-Table TimeCreated, Id -AutoSize
+$gate2 | Format-List TimeCreated, Id, Message | Out-File "$root\Evidence\Pre-Experiment\Gate-Security-4688.txt" -Encoding UTF8
+exp04_gate_4688
+
+TimeCreated             Id
+-----------             --
+11/18/2026 9:48:21 PM 4688
+
+
+PS C:\Windows\system32> $t0 = Get-Date
+schtasks /create /tn "exp04_gate_task" /tr "cmd.exe /c exit" /sc onlogon /f
+schtasks /delete /tn "exp04_gate_task" /f
+Start-Sleep -Seconds 3
+$g3 = @()
+$g3 += Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4698,4699; StartTime=$t0} | Where-Object { $PSItem.Message -match 'exp04_gate_task' }
+$g3 += Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-TaskScheduler/Operational'; Id=106,141; StartTime=$t0} | Where-Object { $PSItem.Message -match 'exp04_gate_task' }
+$g3 | Sort-Object TimeCreated | Format-Table TimeCreated, LogName, Id -AutoSize
+$g3 | Sort-Object TimeCreated | Format-List TimeCreated, LogName, Id, Message | Out-File "$root\Evidence\Pre-Experiment\Gate-ScheduledTask.txt" -Encoding UTF8
+SUCCESS: The scheduled task "exp04_gate_task" has successfully been created.
+SUCCESS: The scheduled task "exp04_gate_task" was successfully deleted.
+
+TimeCreated           LogName                                       Id
+-----------           -------                                       --
+11/18/2026 9:48:58 PM Microsoft-Windows-TaskScheduler/Operational  106
+11/18/2026 9:48:58 PM Security                                    4698
+11/18/2026 9:48:58 PM Microsoft-Windows-TaskScheduler/Operational  141
+11/18/2026 9:48:58 PM Security                                    4699
+
+
+PS C:\Windows\system32> $t0 = Get-Date
+$startup = "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Startup"
+Set-Content -Path "$startup\exp04_gate_startup.txt" -Value 'gate test'
+Start-Sleep -Seconds 3
+Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-Sysmon/Operational'; Id=11; StartTime=$t0} |
+  Where-Object { $PSItem.Message -match 'exp04_gate_startup' } |
+  Tee-Object -Variable gate4 | Format-Table TimeCreated, Id -AutoSize
+$gate4 | Format-List TimeCreated, Id, Message | Out-File "$root\Evidence\Pre-Experiment\Gate-Sysmon-StartupFolder.txt" -Encoding UTF8
+Remove-Item "$startup\exp04_gate_startup.txt"
+Get-ChildItem $startup -Force | Select-Object Name
+
+TimeCreated           Id
+-----------           --
+11/18/2026 9:49:41 PM 11
+
+
+
+Name
+----
+desktop.ini
+
+
+PS C:\Windows\system32> Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4624} -MaxEvents 3 | Select-Object TimeCreated, Id
+
+TimeCreated             Id
+-----------             --
+11/18/2026 9:46:19 PM 4624
+11/18/2026 9:42:52 PM 4624
+11/18/2026 9:41:25 PM 4624
+
+
+PS C:\Windows\system32> Get-PersistState "$root\Evidence\Pre-Experiment\Persistence-Baseline.txt"
+Get-Content "$root\Evidence\Pre-Experiment\Persistence-Baseline.txt"
+Select-String -Path "$root\Evidence\Pre-Experiment\Persistence-Baseline.txt" -Pattern 'exp04'
+Captured: 2026-11-18T21:57:04.3788094+05:00
+=== HKCU Run ===
+
+HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run
+    OneDrive    REG_SZ    "C:\Users\Hassan\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background
+    MicrosoftEdgeAutoLaunch_B2F72D063FCF6F3A996B059E9F3EBF09    REG_SZ    "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start
+
+=== HKLM Run ===
+
+HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run
+    SecurityHealth    REG_EXPAND_SZ    %windir%\system32\SecurityHealthSystray.exe
+    VBoxTray    REG_EXPAND_SZ    %SystemRoot%\system32\VBoxTray.exe
+
+=== User Startup Folder ===
+
+Name
+----
+desktop.ini
+=== All Users Startup Folder ===
+desktop.ini
+=== Scheduled Tasks (non-Microsoft) ===
+
+
+
+TaskPath TaskName                                                                       State
+-------- --------                                                                       -----
+\        MicrosoftEdgeUpdateTaskMachineCore                                             Ready
+\        MicrosoftEdgeUpdateTaskMachineUA                                               Ready
+\        npcapwatchdog                                                                  Ready
+\        OneDrive Reporting Task-S-1-5-21-1474060762-2629289704-2784916117-1001         Ready
+\        OneDrive Standalone Update Task-S-1-5-21-1474060762-2629289704-2784916117-1001 Ready
+\        OneDrive Startup Task-S-1-5-21-1474060762-2629289704-2784916117-1001           Ready
+
+
+PS C:\Windows\system32> New-Item -ItemType Directory -Force -Path C:\Exp04 | Out-Null
+Remove-Item C:\Exp04\exp04_run.cmd -ErrorAction SilentlyContinue
+foreach ($n in 'runkey','startup','task') { Set-Content -Path "C:\Exp04\exp04_$n.cmd" -Value '@echo %date% %time% %~nx0 >> C:\Exp04\exp04_marker.txt' }
+Get-FileHash C:\Exp04\exp04_*.cmd -Algorithm SHA256 | Format-List Hash, Path | Out-File "$root\Evidence\Pre-Experiment\Payload-Info.txt" -Encoding UTF8
+Get-ChildItem C:\Exp04\exp04_*.cmd | ForEach-Object { $PSItem.Name + ": " + (Get-Content $PSItem.FullName) } | Out-File "$root\Evidence\Pre-Experiment\Payload-Info.txt" -Append -Encoding UTF8
+Get-Content "$root\Evidence\Pre-Experiment\Payload-Info.txt"
+Test-Path C:\Exp04\exp04_marker.txt
+
+
+Hash : 8E75CB231B2ADB0A190541ECF51FF7303BC4FEADFEA0684EB158D0B5F6CA4F02
+Path : C:\Exp04\exp04_runkey.cmd
+
+Hash : 8E75CB231B2ADB0A190541ECF51FF7303BC4FEADFEA0684EB158D0B5F6CA4F02
+Path : C:\Exp04\exp04_startup.cmd
+
+Hash : 8E75CB231B2ADB0A190541ECF51FF7303BC4FEADFEA0684EB158D0B5F6CA4F02
+Path : C:\Exp04\exp04_task.cmd
+
+
+
+exp04_runkey.cmd: @echo %date% %time% %~nx0 >> C:\Exp04\exp04_marker.txt
+exp04_startup.cmd: @echo %date% %time% %~nx0 >> C:\Exp04\exp04_marker.txt
+exp04_task.cmd: @echo %date% %time% %~nx0 >> C:\Exp04\exp04_marker.txt
+False
+PS C:\Windows\system32> Stop-Transcript
+Get-ChildItem "$root\Evidence\Pre-Experiment" | Select-Object Name, Length
+**********************
+Windows PowerShell transcript end
+End time: 20261118220137
+**********************

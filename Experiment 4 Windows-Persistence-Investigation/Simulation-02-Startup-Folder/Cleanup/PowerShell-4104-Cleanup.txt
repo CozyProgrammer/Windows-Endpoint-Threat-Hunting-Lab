@@ -1,0 +1,31 @@
+﻿
+
+TimeCreated : 11/19/2026 3:57:37 AM
+LogName     : Microsoft-Windows-PowerShell/Operational
+Id          : 4104
+Message     : Creating Scriptblock text (1 of 1):
+              Mark 'Sim2_CleanupStart'
+              Remove-Item "$startup\exp04_startup.cmd"
+              Start-Sleep -Seconds 5
+              Test-Path "$startup\exp04_startup.cmd"
+              Get-ChildItem $startup -Force | Select-Object Name
+              Get-PersistState "$sim2\Cleanup\After-State.txt"
+              $norm = { param($p) Get-Content $p | Where-Object { $_ -notmatch '^Captured' } | ForEach-Object { ($_ 
+              -replace '\s+(Ready|Running|Disabled)\s*$','' -replace '-{2,}','--' -replace '\s+',' ').Trim() } | 
+              Where-Object { $_ } }
+              $d = Compare-Object (& $norm "$root\Evidence\Pre-Experiment\Persistence-Baseline.txt") (& $norm 
+              "$sim2\Cleanup\After-State.txt")
+              $result = if (-not $d) { "NO DIFFERENCES (task State ignored)" } else { $d | Out-String }
+              $result | Out-File "$sim2\Cleanup\Baseline-Comparison.txt" -Encoding UTF8
+              Get-Content "$sim2\Cleanup\Baseline-Comparison.txt"
+              Remove-Item C:\Exp04\exp04_marker.txt
+              Test-Path C:\Exp04\exp04_marker.txt
+              $from = (GetMark 'Sim2_CleanupStart').AddSeconds(-5); $to = Get-Date
+              Export-Evidence $from $to 'exp04_startup|exp04_marker' "$sim2\Cleanup" 'Cleanup'
+              Stop-Transcript
+              
+              ScriptBlock ID: ead6ae5c-f613-4717-bca4-18b0ca8c8ebd
+              Path: 
+
+
+

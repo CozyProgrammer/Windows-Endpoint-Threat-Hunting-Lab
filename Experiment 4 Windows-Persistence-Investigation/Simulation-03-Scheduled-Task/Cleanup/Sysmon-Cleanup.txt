@@ -1,0 +1,60 @@
+﻿
+
+TimeCreated : 11/19/2026 4:31:01 AM
+LogName     : Microsoft-Windows-Sysmon/Operational
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-18 23:31:01.741
+              ProcessGuid: {9be3f2bc-3535-6afe-df1c-000000002600}
+              ProcessId: 8524
+              Image: C:\Windows\System32\schtasks.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Task Scheduler Configuration Tool
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: schtasks.exe
+              CommandLine: "C:\Windows\system32\schtasks.exe" /delete /tn exp04_task /f
+              CurrentDirectory: C:\Windows\system32\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-333e-6afe-18b2-1c0100000000}
+              LogonId: 0x11CB218
+              TerminalSessionId: 3
+              IntegrityLevel: High
+              Hashes: MD5=D4DA03B7BB20B7E4F1B762A365D4DD4F,SHA256=9A80453518078BADF0679B0CF30F50A83163E5264A2665C6052CC27F168C50F2,IMPHASH=ECCE05491F2E8F279F4790BCB1318C05
+              ParentProcessGuid: {00000000-0000-0000-0000-000000000000}
+              ParentProcessId: 8216
+              ParentImage: -
+              ParentCommandLine: -
+              ParentUser: -
+
+TimeCreated : 11/19/2026 4:31:07 AM
+LogName     : Microsoft-Windows-Sysmon/Operational
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-18 23:31:06.983
+              ProcessGuid: {9be3f2bc-353a-6afe-ee1c-000000002600}
+              ProcessId: 5696
+              Image: C:\Windows\System32\schtasks.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Task Scheduler Configuration Tool
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: schtasks.exe
+              CommandLine: "C:\Windows\system32\schtasks.exe" /query /tn exp04_task
+              CurrentDirectory: C:\Windows\system32\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-333e-6afe-18b2-1c0100000000}
+              LogonId: 0x11CB218
+              TerminalSessionId: 3
+              IntegrityLevel: High
+              Hashes: MD5=D4DA03B7BB20B7E4F1B762A365D4DD4F,SHA256=9A80453518078BADF0679B0CF30F50A83163E5264A2665C6052CC27F168C50F2,IMPHASH=ECCE05491F2E8F279F4790BCB1318C05
+              ParentProcessGuid: {00000000-0000-0000-0000-000000000000}
+              ParentProcessId: 8216
+              ParentImage: -
+              ParentCommandLine: -
+              ParentUser: -
+
+
+

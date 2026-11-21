@@ -1,0 +1,45 @@
+﻿
+
+TimeCreated : 11/19/2026 3:43:35 AM
+LogName     : Microsoft-Windows-PowerShell/Operational
+Id          : 4104
+Message     : Creating Scriptblock text (1 of 1):
+              Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-Sysmon/Operational'; Id=11; 
+              StartTime=(Get-Date).AddMinutes(-20)} | Where-Object { $PSItem.Message -match 'exp04_startup' } | 
+              Format-List TimeCreated, Id, Message
+              
+              ScriptBlock ID: c8240554-8d10-4fbf-b5ca-db9390d0676c
+              Path: 
+
+TimeCreated : 11/19/2026 3:43:36 AM
+LogName     : Microsoft-Windows-PowerShell/Operational
+Id          : 4104
+Message     : Creating Scriptblock text (1 of 1):
+              { $PSItem.Message -match 'exp04_startup' }
+              
+              ScriptBlock ID: b229fe78-6b58-4c16-895c-4e850cbecfff
+              Path: 
+
+TimeCreated : 11/19/2026 3:51:15 AM
+LogName     : Microsoft-Windows-PowerShell/Operational
+Id          : 4104
+Message     : Creating Scriptblock text (1 of 1):
+              $root = "$env:USERPROFILE\Desktop\Experiment-04-Windows-Persistence-Investigation"
+              Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
+              . "$root\Logs\helpers.ps1"
+              $sim2 = "$root\Evidence\Simulation-02-Startup-Folder"
+              $startup = "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Startup"
+              Start-Transcript -Path "$sim2\Execution\Sim2-Execution-and-Cleanup-Transcript.txt" -Append
+              Mark 'Sim2_LoginChecked'
+              for ($i=0; $i -lt 24 -and -not (Test-Path C:\Exp04\exp04_marker.txt); $i++) { Start-Sleep -Seconds 5 }
+              Test-Path C:\Exp04\exp04_marker.txt
+              Get-Content C:\Exp04\exp04_marker.txt
+              Copy-Item C:\Exp04\exp04_marker.txt "$sim2\Execution\exp04_marker-copy.txt"
+              Get-FileHash C:\Exp04\exp04_marker.txt, "$sim2\Execution\exp04_marker-copy.txt" | Format-Table Hash, 
+              Path -AutoSize
+              
+              ScriptBlock ID: bcf27c65-479e-41a7-8375-b290d815231c
+              Path: 
+
+
+

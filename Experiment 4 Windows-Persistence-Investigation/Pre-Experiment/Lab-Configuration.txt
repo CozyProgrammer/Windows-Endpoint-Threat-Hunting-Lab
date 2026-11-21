@@ -1,0 +1,51 @@
+﻿=== Windows ===
+
+
+WindowsProductName : Windows 10 Pro N
+WindowsVersion     : 2009
+OsBuildNumber      : 19045
+
+
+
+=== PowerShell ===
+
+Major  Minor  Build  Revision
+-----  -----  -----  --------
+5      1      19041  3803    
+=== Date and time zone ===
+
+DisplayHint : DateTime
+Date        : 11/18/2026 12:00:00 AM
+Day         : 18
+DayOfWeek   : Wednesday
+DayOfYear   : 322
+Hour        : 21
+Kind        : Local
+Millisecond : 536
+Minute      : 41
+Month       : 11
+Second      : 25
+Ticks       : 639306348855365822
+TimeOfDay   : 21:41:25.5365822
+Year        : 2026
+DateTime    : Wednesday, November 18, 2026 9:41:25 PM
+
+
+Id          : Pakistan Standard Time
+DisplayName : (UTC+05:00) Islamabad, Karachi
+
+=== User ===
+desktop-kjecti5\hassan
+=== Network ===
+
+IgnoreCase : True
+LineNumber : 9
+Line       :    IPv4 Address. . . . . . . . . . . : 192.168.56.101
+Filename   : InputStream
+Path       : InputStream
+Pattern    : IPv4
+Context    : 
+Matches    : {0}
+
+
+

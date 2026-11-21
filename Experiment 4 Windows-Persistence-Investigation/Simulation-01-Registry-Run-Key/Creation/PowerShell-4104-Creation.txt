@@ -1,0 +1,22 @@
+﻿
+
+TimeCreated : 11/19/2026 12:42:34 AM
+LogName     : Microsoft-Windows-PowerShell/Operational
+Id          : 4104
+Message     : Creating Scriptblock text (1 of 1):
+              Mark 'Sim1_CreateStart'
+              reg add "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v exp04_run /t REG_SZ /d 
+              "C:\Exp04\exp04_runkey.cmd" /f
+              Start-Sleep -Seconds 5
+              reg query "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v exp04_run
+              reg query "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" | Out-File 
+              "$sim1\Creation\RunKey-After-Creation.txt" -Encoding UTF8
+              Get-PersistState "$sim1\Creation\State-After-Creation.txt"
+              $from = (GetMark 'Sim1_CreateStart').AddSeconds(-5); $to = Get-Date
+              Export-Evidence $from $to 'exp04_run' "$sim1\Creation" 'Creation'
+              
+              ScriptBlock ID: 26cfad02-45d3-4e7c-8a5b-3645ea0913af
+              Path: 
+
+
+

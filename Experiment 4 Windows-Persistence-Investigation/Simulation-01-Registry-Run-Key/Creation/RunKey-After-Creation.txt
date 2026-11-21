@@ -1,0 +1,6 @@
+﻿
+HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run
+    OneDrive    REG_SZ    "C:\Users\Hassan\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background
+    MicrosoftEdgeAutoLaunch_B2F72D063FCF6F3A996B059E9F3EBF09    REG_SZ    "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start
+    exp04_run    REG_SZ    C:\Exp04\exp04_runkey.cmd
+

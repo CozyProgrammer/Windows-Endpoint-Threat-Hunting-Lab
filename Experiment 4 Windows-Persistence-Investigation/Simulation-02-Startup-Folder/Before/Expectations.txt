@@ -1,0 +1,15 @@
+﻿SIMULATION 02 - STARTUP FOLDER - EXPECTATIONS
+Written: 2026-11-19T03:35:36.5228561+05:00 (before the simulation is run)
+
+CREATION
+1. Sysmon Event 11: TargetFilename ends with Start Menu\Programs\Startup\exp04_startup.cmd. Image = powershell.exe (the process that copied it).
+2. PowerShell Event 4104 contains the typed Copy-Item command.
+3. No Event 1 / 4688 for the copy itself (Copy-Item starts no new process). Record what happens.
+EXECUTION
+4. After sign-in, cmd.exe runs the Startup copy: CommandLine contains Startup\exp04_startup.cmd, parent explorer.exe, Medium integrity.
+5. C:\Exp04\exp04_marker.txt gets a line ending with exp04_startup.cmd.
+6. Security 4647 at sign-out and 4624 (Logon Type 2) at sign-in.
+CLEANUP
+7. The file is removed from Startup, and Test-Path returns False. A Sysmon file-delete event appears only if the config logs it. Record what happens.
+8. After-State equals the baseline (task State ignored).
+UNKNOWN (record what happens): delay before execution; whether Sysmon logs the delete.

@@ -1,0 +1,33 @@
+﻿
+
+TimeCreated : 11/19/2026 4:25:43 AM
+LogName     : Microsoft-Windows-PowerShell/Operational
+Id          : 4104
+Message     : Creating Scriptblock text (1 of 1):
+              $root = "$env:USERPROFILE\Desktop\Experiment-04-Windows-Persistence-Investigation"
+              Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
+              . "$root\Logs\helpers.ps1"
+              $sim3 = "$root\Evidence\Simulation-03-Scheduled-Task"
+              Start-Transcript -Path "$sim3\Execution\Sim3-Execution-and-Cleanup-Transcript.txt" -Append
+              Mark 'Sim3_LoginChecked'
+              for ($i=0; $i -lt 24 -and -not (Test-Path C:\Exp04\exp04_marker.txt); $i++) { Start-Sleep -Seconds 5 }
+              Test-Path C:\Exp04\exp04_marker.txt
+              Get-Content C:\Exp04\exp04_marker.txt
+              Copy-Item C:\Exp04\exp04_marker.txt "$sim3\Execution\exp04_marker-copy.txt"
+              Get-FileHash C:\Exp04\exp04_marker.txt, "$sim3\Execution\exp04_marker-copy.txt" | Format-Table Hash, 
+              Path -AutoSize
+              $from = (GetMark 'Sim3_LogoffTime').AddMinutes(-1); $to = Get-Date
+              Export-Evidence $from $to 'exp04_task|exp04_marker' "$sim3\Execution" 'Execution'
+              Get-WinEvent -FilterHashtable @{LogName='Security'; Id=4624,4634,4647; StartTime=$from; EndTime=$to} 
+              -ErrorAction SilentlyContinue |
+                Where-Object { $PSItem.Message -match 'Hassan' } | Sort-Object TimeCreated |
+                Select-Object TimeCreated, Id, @{n='LogonType';e={ if ($PSItem.Message -match 'Logon Type:\s+(\d+)') { 
+              $Matches[1] } }} |
+                Tee-Object -Variable lg | Format-Table -AutoSize
+              $lg | Format-Table -AutoSize | Out-File "$sim3\Execution\Logon-Logoff-Events.txt" -Encoding UTF8
+              
+              ScriptBlock ID: 39c12aa7-e069-49f1-8196-58bffe663263
+              Path: 
+
+
+

@@ -1,0 +1,46 @@
+﻿
+
+TimeCreated : 11/19/2026 12:56:27 AM
+LogName     : Security
+Id          : 4688
+Message     : A new process has been created.
+              
+              Creator Subject:
+              	Security ID:		S-1-5-21-1474060762-2629289704-2784916117-1001
+              	Account Name:		Hassan
+              	Account Domain:		DESKTOP-KJECTI5
+              	Logon ID:		0x1814D51
+              
+              Target Subject:
+              	Security ID:		S-1-0-0
+              	Account Name:		-
+              	Account Domain:		-
+              	Logon ID:		0x0
+              
+              Process Information:
+              	New Process ID:		0xb74
+              	New Process Name:	C:\Windows\System32\cmd.exe
+              	Token Elevation Type:	%%1938
+              	Mandatory Label:		S-1-16-8192
+              	Creator Process ID:	0x1708
+              	Creator Process Name:	C:\Windows\explorer.exe
+              	Process Command Line:	C:\Windows\system32\cmd.exe /c ""C:\Exp04\exp04_runkey.cmd" "
+              
+              Token Elevation Type indicates the type of token that was assigned to the new process in accordance with 
+              User Account Control policy.
+              
+              Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User 
+              Account Control is disabled or if the user is the built-in Administrator account or a service account.
+              
+              Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used 
+              when User Account Control is enabled and the user chooses to start the program using Run as 
+              administrator.  An elevated token is also used when an application is configured to always require 
+              administrative privilege or to always require maximum privilege, and the user is a member of the 
+              Administrators group.
+              
+              Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  
+              The limited token is used when User Account Control is enabled, the application does not require 
+              administrative privilege, and the user does not choose to start the program using Run as administrator.
+
+
+

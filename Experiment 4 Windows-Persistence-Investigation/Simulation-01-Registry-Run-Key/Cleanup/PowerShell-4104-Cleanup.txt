@@ -1,0 +1,26 @@
+﻿
+
+TimeCreated : 11/19/2026 1:02:11 AM
+LogName     : Microsoft-Windows-PowerShell/Operational
+Id          : 4104
+Message     : Creating Scriptblock text (1 of 1):
+              Mark 'Sim1_CleanupStart'
+              reg delete "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v exp04_run /f
+              Start-Sleep -Seconds 5
+              reg query "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v exp04_run
+              Get-PersistState "$sim1\Cleanup\After-State.txt"
+              $a = Get-Content "$root\Evidence\Pre-Experiment\Persistence-Baseline.txt" | Where-Object { $PSItem 
+              -notmatch '^Captured' }
+              $b = Get-Content "$sim1\Cleanup\After-State.txt" | Where-Object { $PSItem -notmatch '^Captured' }
+              Compare-Object $a $b
+              Remove-Item C:\Exp04\exp04_marker.txt
+              Test-Path C:\Exp04\exp04_marker.txt
+              $from = (GetMark 'Sim1_CleanupStart').AddSeconds(-5); $to = Get-Date
+              Export-Evidence $from $to 'exp04_run|exp04_marker' "$sim1\Cleanup" 'Cleanup'
+              Stop-Transcript
+              
+              ScriptBlock ID: 071df869-fad5-4a93-a21d-d47795ef8d64
+              Path: 
+
+
+

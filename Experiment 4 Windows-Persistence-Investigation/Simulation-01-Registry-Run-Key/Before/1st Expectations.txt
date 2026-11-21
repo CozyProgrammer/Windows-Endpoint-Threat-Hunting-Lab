@@ -1,0 +1,15 @@
+﻿SIMULATION 01 - REGISTRY RUN KEY - EXPECTATIONS
+Written: 2026-11-19T00:38:17.5515283+05:00 (before the simulation is run)
+
+CREATION
+1. Sysmon Event 13 (value set): TargetObject ends with Software\Microsoft\Windows\CurrentVersion\Run\exp04_run, under a HKU\<SID> path (not HKCU). Details = C:\Exp04\exp04_runkey.cmd. Image = reg.exe.
+2. Sysmon Event 1 and Security Event 4688 for reg.exe, command line contains: reg add ... exp04_run.
+3. PowerShell Event 4104 contains the typed reg add command.
+EXECUTION
+4. After sign-in, a cmd.exe process runs exp04_runkey.cmd, parent explorer.exe, Medium integrity, within about 1 to 2 minutes (Windows delays startup items).
+5. C:\Exp04\exp04_marker.txt gets a line ending with exp04_runkey.cmd.
+6. Security 4647/4634 at sign-out and 4624 (Logon Type 2) at sign-in for the user.
+CLEANUP
+7. Sysmon Event 12 (value deleted) for exp04_run, plus reg.exe Event 1 and 4688.
+8. reg query returns "unable to find", and After-State equals the baseline.
+UNKNOWN (record what happens): exact delay before execution; exact parent process.

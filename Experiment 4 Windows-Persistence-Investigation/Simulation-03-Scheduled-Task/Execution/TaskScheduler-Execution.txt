@@ -1,0 +1,39 @@
+﻿
+
+TimeCreated : 11/19/2026 4:22:43 AM
+LogName     : Microsoft-Windows-TaskScheduler/Operational
+Id          : 119
+Message     : Task Scheduler launched "{40fa4c89-4e90-4d61-9bae-32fd5a9fd25c}"  instance of task "\exp04_task" due to 
+              user "DESKTOP-KJECTI5\Hassan"  logon.
+
+TimeCreated : 11/19/2026 4:22:43 AM
+LogName     : Microsoft-Windows-TaskScheduler/Operational
+Id          : 129
+Message     : Task Scheduler launch task "\exp04_task" , instance "C:\Windows\SYSTEM32\cmd.exe"  with process ID 5988.
+
+TimeCreated : 11/19/2026 4:22:43 AM
+LogName     : Microsoft-Windows-TaskScheduler/Operational
+Id          : 100
+Message     : Task Scheduler started "{40fa4c89-4e90-4d61-9bae-32fd5a9fd25c}" instance of the "\exp04_task" task for 
+              user "DESKTOP-KJECTI5\Hassan".
+
+TimeCreated : 11/19/2026 4:22:43 AM
+LogName     : Microsoft-Windows-TaskScheduler/Operational
+Id          : 200
+Message     : Task Scheduler launched action "C:\Windows\SYSTEM32\cmd.exe" in instance 
+              "{40fa4c89-4e90-4d61-9bae-32fd5a9fd25c}" of task "\exp04_task".
+
+TimeCreated : 11/19/2026 4:23:19 AM
+LogName     : Microsoft-Windows-TaskScheduler/Operational
+Id          : 201
+Message     : Task Scheduler successfully completed task "\exp04_task" , instance 
+              "{40fa4c89-4e90-4d61-9bae-32fd5a9fd25c}" , action "C:\Windows\SYSTEM32\cmd.exe" with return code 0.
+
+TimeCreated : 11/19/2026 4:23:19 AM
+LogName     : Microsoft-Windows-TaskScheduler/Operational
+Id          : 102
+Message     : Task Scheduler successfully finished "{40fa4c89-4e90-4d61-9bae-32fd5a9fd25c}" instance of the 
+              "\exp04_task" task for user "DESKTOP-KJECTI5\Hassan".
+
+
+

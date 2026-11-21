@@ -1,0 +1,75 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261119033640
+Username: DESKTOP-KJECTI5\Hassan
+RunAs User: DESKTOP-KJECTI5\Hassan
+Configuration Name: 
+Machine: DESKTOP-KJECTI5 (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 5712
+PSVersion: 5.1.19041.3803
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3803
+BuildVersion: 10.0.19041.3803
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-02-Startup-Folder\Creation\Sim2-Creation-Transcript.txt
+False
+False
+Sim1_CleanupStart=2026-11-19T01:02:11.9380073+05:00
+Sim2_GateDone=2026-11-19T03:34:17.3985324+05:00
+Sim2_BeforeStart=2026-11-19T03:36:40.6246769+05:00
+PS C:\Windows\system32> Mark 'Sim2_CreateStart'
+Copy-Item C:\Exp04\exp04_startup.cmd "$startup\exp04_startup.cmd"
+Start-Sleep -Seconds 5
+Get-ChildItem $startup -Force | Select-Object Name, Length
+Get-FileHash C:\Exp04\exp04_startup.cmd, "$startup\exp04_startup.cmd" | Format-Table Hash, Path -AutoSize
+Get-ChildItem $startup -Force | Select-Object Name | Out-File "$sim2\Creation\Startup-Folder-After-Creation.txt" -Encoding UTF8
+Get-PersistState "$sim2\Creation\State-After-Creation.txt"
+$from = (GetMark 'Sim2_CreateStart').AddSeconds(-5); $to = Get-Date
+Export-Evidence $from $to 'exp04_startup|exp04_marker' "$sim2\Creation" 'Creation'
+
+Name              Length
+----              ------
+desktop.ini          174
+exp04_startup.cmd     56
+
+
+
+Hash                                                             Path
+----                                                             ----
+8E75CB231B2ADB0A190541ECF51FF7303BC4FEADFEA0684EB158D0B5F6CA4F02 C:\Exp04\exp04_startup.cmd
+8E75CB231B2ADB0A190541ECF51FF7303BC4FEADFEA0684EB158D0B5F6CA4F02 C:\Users\Hassan\AppData\Roaming\Microsoft\Windows\S...
+
+
+Sysmon           1 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-02-Startup-Folder\Creation\Sysmon-Creation.txt
+Security         0 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-02-Startup-Folder\Creation\Security-Creation.txt
+PowerShell-4104  1 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-02-Startup-Folder\Creation\PowerShell-4104-Creation.txt
+TaskScheduler    0 events -> C:\Users\Hassan\Desktop\Experiment-04-Windows-Persistence-Investigation\Evidence\Simulation-02-Startup-Folder\Creation\TaskScheduler-Creation.txt
+PS C:\Windows\system32> Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-Sysmon/Operational'; Id=11; StartTime=(Get-Date).AddMinutes(-20)} | Where-Object { $PSItem.Message -match 'exp04_startup' } | Format-List TimeCreated, Id, Message
+
+
+TimeCreated : 11/19/2026 3:40:17 AM
+Id          : 11
+Message     : File created:
+              RuleName: T1023
+              UtcTime: 2026-11-18 22:40:16.998
+              ProcessGuid: {9be3f2bc-2710-6afe-3101-000000002600}
+              ProcessId: 5712
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              TargetFilename: C:\Users\Hassan\AppData\Roaming\Microsoft\Windows\Start
+              Menu\Programs\Startup\exp04_startup.cmd
+              CreationUtcTime: 2026-11-18 22:40:16.998
+              User: DESKTOP-KJECTI5\Hassan
+
+
+
+PS C:\Windows\system32> Mark 'Sim2_LogoffTime'
+Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261119034353
+**********************

@@ -1,0 +1,33 @@
+﻿
+
+TimeCreated : 11/19/2026 12:56:27 AM
+LogName     : Microsoft-Windows-Sysmon/Operational
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-18 19:56:27.136
+              ProcessGuid: {9be3f2bc-02eb-6afe-2e28-000000002500}
+              ProcessId: 2932
+              Image: C:\Windows\System32\cmd.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Windows Command Processor
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: Cmd.Exe
+              CommandLine: C:\Windows\system32\cmd.exe /c ""C:\Exp04\exp04_runkey.cmd" "
+              CurrentDirectory: C:\Windows\system32\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-02c6-6afe-514d-810100000000}
+              LogonId: 0x1814D51
+              TerminalSessionId: 2
+              IntegrityLevel: Medium
+              Hashes: MD5=CB6CD09F6A25744A8FA6E4B3E4D260C5,SHA256=265B69033CEA7A9F8214A34CD9B17912909AF46C7A47395DD7BB8
+              93A24507E59,IMPHASH=272245E2988E1E430500B852C4FB5E18
+              ParentProcessGuid: {9be3f2bc-02cb-6afe-db27-000000002500}
+              ParentProcessId: 5896
+              ParentImage: C:\Windows\explorer.exe
+              ParentCommandLine: C:\Windows\Explorer.EXE
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+
+

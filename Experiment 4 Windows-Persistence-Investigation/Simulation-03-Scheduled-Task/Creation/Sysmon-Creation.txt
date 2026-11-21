@@ -1,0 +1,105 @@
+﻿
+
+TimeCreated : 11/19/2026 4:19:05 AM
+LogName     : Microsoft-Windows-Sysmon/Operational
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-18 23:19:05.321
+              ProcessGuid: {9be3f2bc-3269-6afe-2117-000000002600}
+              ProcessId: 5684
+              Image: C:\Windows\System32\schtasks.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Task Scheduler Configuration Tool
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: schtasks.exe
+              CommandLine: "C:\Windows\system32\schtasks.exe" /create /tn exp04_task /tr C:\Exp04\exp04_task.cmd /sc 
+              onlogon /f
+              CurrentDirectory: C:\Windows\system32\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-2b4f-6afe-5ce5-790000000000}
+              LogonId: 0x79E55C
+              TerminalSessionId: 2
+              IntegrityLevel: High
+              Hashes: MD5=D4DA03B7BB20B7E4F1B762A365D4DD4F,SHA256=9A80453518078BADF0679B0CF30F50A83163E5264A2665C6052CC
+              27F168C50F2,IMPHASH=ECCE05491F2E8F279F4790BCB1318C05
+              ParentProcessGuid: {9be3f2bc-30e8-6afe-1114-000000002600}
+              ParentProcessId: 4996
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+TimeCreated : 11/19/2026 4:19:08 AM
+LogName     : Microsoft-Windows-Sysmon/Operational
+Id          : 11
+Message     : File created:
+              RuleName: T1053
+              UtcTime: 2026-11-18 23:19:07.951
+              ProcessGuid: {9be3f2bc-25ff-6afe-1900-000000002600}
+              ProcessId: 1160
+              Image: C:\Windows\system32\svchost.exe
+              TargetFilename: C:\Windows\System32\Tasks\exp04_task
+              CreationUtcTime: 2026-11-18 23:19:07.951
+              User: NT AUTHORITY\SYSTEM
+
+TimeCreated : 11/19/2026 4:19:15 AM
+LogName     : Microsoft-Windows-Sysmon/Operational
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-18 23:19:15.863
+              ProcessGuid: {9be3f2bc-3273-6afe-3417-000000002600}
+              ProcessId: 544
+              Image: C:\Windows\System32\schtasks.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Task Scheduler Configuration Tool
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: schtasks.exe
+              CommandLine: "C:\Windows\system32\schtasks.exe" /query /tn exp04_task
+              CurrentDirectory: C:\Windows\system32\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-2b4f-6afe-5ce5-790000000000}
+              LogonId: 0x79E55C
+              TerminalSessionId: 2
+              IntegrityLevel: High
+              Hashes: MD5=D4DA03B7BB20B7E4F1B762A365D4DD4F,SHA256=9A80453518078BADF0679B0CF30F50A83163E5264A2665C6052CC
+              27F168C50F2,IMPHASH=ECCE05491F2E8F279F4790BCB1318C05
+              ParentProcessGuid: {9be3f2bc-30e8-6afe-1114-000000002600}
+              ParentProcessId: 4996
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+TimeCreated : 11/19/2026 4:19:18 AM
+LogName     : Microsoft-Windows-Sysmon/Operational
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-18 23:19:18.874
+              ProcessGuid: {9be3f2bc-3276-6afe-3c17-000000002600}
+              ProcessId: 564
+              Image: C:\Windows\System32\schtasks.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Task Scheduler Configuration Tool
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: schtasks.exe
+              CommandLine: "C:\Windows\system32\schtasks.exe" /query /tn exp04_task /xml
+              CurrentDirectory: C:\Windows\system32\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-2b4f-6afe-5ce5-790000000000}
+              LogonId: 0x79E55C
+              TerminalSessionId: 2
+              IntegrityLevel: High
+              Hashes: MD5=D4DA03B7BB20B7E4F1B762A365D4DD4F,SHA256=9A80453518078BADF0679B0CF30F50A83163E5264A2665C6052CC
+              27F168C50F2,IMPHASH=ECCE05491F2E8F279F4790BCB1318C05
+              ParentProcessGuid: {9be3f2bc-30e8-6afe-1114-000000002600}
+              ParentProcessId: 4996
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+
+

@@ -1,0 +1,22 @@
+﻿
+
+TimeCreated : 11/19/2026 3:40:16 AM
+LogName     : Microsoft-Windows-PowerShell/Operational
+Id          : 4104
+Message     : Creating Scriptblock text (1 of 1):
+              Mark 'Sim2_CreateStart'
+              Copy-Item C:\Exp04\exp04_startup.cmd "$startup\exp04_startup.cmd"
+              Start-Sleep -Seconds 5
+              Get-ChildItem $startup -Force | Select-Object Name, Length
+              Get-FileHash C:\Exp04\exp04_startup.cmd, "$startup\exp04_startup.cmd" | Format-Table Hash, Path -AutoSize
+              Get-ChildItem $startup -Force | Select-Object Name | Out-File 
+              "$sim2\Creation\Startup-Folder-After-Creation.txt" -Encoding UTF8
+              Get-PersistState "$sim2\Creation\State-After-Creation.txt"
+              $from = (GetMark 'Sim2_CreateStart').AddSeconds(-5); $to = Get-Date
+              Export-Evidence $from $to 'exp04_startup|exp04_marker' "$sim2\Creation" 'Creation'
+              
+              ScriptBlock ID: e338c71b-2783-4cc6-91b8-1a2cf2b44819
+              Path: 
+
+
+

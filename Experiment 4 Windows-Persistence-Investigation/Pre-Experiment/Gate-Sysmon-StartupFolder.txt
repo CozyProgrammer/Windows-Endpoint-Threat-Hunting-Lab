@@ -1,0 +1,16 @@
+﻿
+
+TimeCreated : 11/18/2026 9:49:41 PM
+Id          : 11
+Message     : File created:
+              RuleName: T1023
+              UtcTime: 2026-11-18 16:49:41.614
+              ProcessGuid: {9be3f2bc-d512-6afd-6a07-000000002500}
+              ProcessId: 5000
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              TargetFilename: C:\Users\Hassan\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\exp04_gate_startup.txt
+              CreationUtcTime: 2026-11-18 16:49:41.614
+              User: DESKTOP-KJECTI5\Hassan
+
+
+
