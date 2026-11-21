@@ -1,0 +1,91 @@
+﻿
+
+TimeCreated : 11/15/2026 10:25:57 PM
+Id          : 1
+ProcessId   : 3048
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-15 17:25:57.837
+              ProcessGuid: {9be3f2bc-eb25-6af9-5533-000000002000}
+              ProcessId: 7228
+              Image: C:\Windows\System32\HOSTNAME.EXE
+              FileVersion: 10.0.19041.1 (WinBuild.160101.0800)
+              Description: Hostname APP
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: hostname.exe
+              CommandLine: "C:\Windows\system32\HOSTNAME.EXE"
+              CurrentDirectory: C:\Users\Hassan\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-b2cd-6af9-18aa-020000000000}
+              LogonId: 0x2AA18
+              TerminalSessionId: 1
+              IntegrityLevel: Medium
+              Hashes: MD5=33AFAA43B84BDEAB12E02F9DBD2B2EE0,SHA256=A90C3FB350A11C6F6A6EFA9607987D924D1DE65E09CA9FAF2E0E0
+              E00531EE335,IMPHASH=5CD891320C666621E9783444DB8CBA78
+              ParentProcessGuid: {9be3f2bc-eadc-6af9-bb32-000000002000}
+              ParentProcessId: 8556
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+TimeCreated : 11/15/2026 10:24:53 PM
+Id          : 1
+ProcessId   : 3048
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-15 17:24:53.639
+              ProcessGuid: {9be3f2bc-eae5-6af9-d032-000000002000}
+              ProcessId: 7752
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Windows PowerShell
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: PowerShell.EXE
+              CommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              CurrentDirectory: C:\Windows\system32\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-b2cd-6af9-eda9-020000000000}
+              LogonId: 0x2A9ED
+              TerminalSessionId: 1
+              IntegrityLevel: High
+              Hashes: MD5=6726185B70B5ADF05E8A1A1DF82EBF30,SHA256=64DD55E1C2373DEED25C2776F553C632E58C45E56A0E4639DFD54
+              EE97EAB9C19,IMPHASH=E3007C8E0098D06ABF617EEE6F0C5ABD
+              ParentProcessGuid: {9be3f2bc-b2fd-6af9-b300-000000002000}
+              ParentProcessId: 2128
+              ParentImage: C:\Windows\explorer.exe
+              ParentCommandLine: C:\Windows\Explorer.EXE
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+TimeCreated : 11/15/2026 10:24:44 PM
+Id          : 1
+ProcessId   : 3048
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-15 17:24:44.108
+              ProcessGuid: {9be3f2bc-eadc-6af9-bb32-000000002000}
+              ProcessId: 8556
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Windows PowerShell
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: PowerShell.EXE
+              CommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" 
+              CurrentDirectory: C:\Users\Hassan\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-b2cd-6af9-18aa-020000000000}
+              LogonId: 0x2AA18
+              TerminalSessionId: 1
+              IntegrityLevel: Medium
+              Hashes: MD5=6726185B70B5ADF05E8A1A1DF82EBF30,SHA256=64DD55E1C2373DEED25C2776F553C632E58C45E56A0E4639DFD54
+              EE97EAB9C19,IMPHASH=E3007C8E0098D06ABF617EEE6F0C5ABD
+              ParentProcessGuid: {9be3f2bc-b2fd-6af9-b300-000000002000}
+              ParentProcessId: 2128
+              ParentImage: C:\Windows\explorer.exe
+              ParentCommandLine: C:\Windows\Explorer.EXE
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+
+

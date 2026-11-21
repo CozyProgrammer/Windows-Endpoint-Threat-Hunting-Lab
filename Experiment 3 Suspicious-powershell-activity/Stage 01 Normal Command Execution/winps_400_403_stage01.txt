@@ -1,0 +1,76 @@
+﻿
+
+TimeCreated : 11/15/2026 10:27:03 PM
+Id          : 403
+ProcessId   : 0
+Message     : Engine state is changed from Available to Stopped. 
+              
+              Details: 
+              	NewEngineState=Stopped
+              	PreviousEngineState=Available
+              
+              	SequenceNumber=149
+              
+              	HostName=ConsoleHost
+              	HostVersion=5.1.19041.3803
+              	HostId=e36f0ba0-014b-490e-bfae-93489f7d052c
+              	HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              	EngineVersion=5.1.19041.3803
+              	RunspaceId=2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+              	PipelineId=
+              	CommandName=
+              	CommandType=
+              	ScriptName=
+              	CommandPath=
+              	CommandLine=
+
+TimeCreated : 11/15/2026 10:24:55 PM
+Id          : 400
+ProcessId   : 0
+Message     : Engine state is changed from None to Available. 
+              
+              Details: 
+              	NewEngineState=Available
+              	PreviousEngineState=None
+              
+              	SequenceNumber=13
+              
+              	HostName=ConsoleHost
+              	HostVersion=5.1.19041.3803
+              	HostId=c6ef95ac-86a4-423f-b308-d934284277cd
+              	HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              	EngineVersion=5.1.19041.3803
+              	RunspaceId=af9fff5a-b68b-4e30-ad5e-99ba05461135
+              	PipelineId=
+              	CommandName=
+              	CommandType=
+              	ScriptName=
+              	CommandPath=
+              	CommandLine=
+
+TimeCreated : 11/15/2026 10:24:47 PM
+Id          : 400
+ProcessId   : 0
+Message     : Engine state is changed from None to Available. 
+              
+              Details: 
+              	NewEngineState=Available
+              	PreviousEngineState=None
+              
+              	SequenceNumber=13
+              
+              	HostName=ConsoleHost
+              	HostVersion=5.1.19041.3803
+              	HostId=e36f0ba0-014b-490e-bfae-93489f7d052c
+              	HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              	EngineVersion=5.1.19041.3803
+              	RunspaceId=2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+              	PipelineId=
+              	CommandName=
+              	CommandType=
+              	ScriptName=
+              	CommandPath=
+              	CommandLine=
+
+
+

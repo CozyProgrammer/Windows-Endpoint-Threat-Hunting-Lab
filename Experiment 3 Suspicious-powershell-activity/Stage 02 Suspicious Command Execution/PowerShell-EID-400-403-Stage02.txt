@@ -1,0 +1,198 @@
+﻿TimeCreated : 11/16/2026 9:16:07 PM
+Id          : 403
+Message     : Engine state is changed from Available to Stopped.
+
+              Details:
+                NewEngineState=Stopped
+                PreviousEngineState=Available
+
+                SequenceNumber=35
+
+                HostName=ConsoleHost
+                HostVersion=5.1.19041.3803
+                HostId=1e693cfb-e8d5-4b43-86bd-01cddd5aa492
+                HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy
+              Bypass -WindowStyle Hidden -Command whoami | Out-File C:\Users\Hassan\Downloads\stage02_combined.txt
+                EngineVersion=5.1.19041.3803
+                RunspaceId=0e49c47f-1e9a-4e7f-80a6-22d952c898be
+                PipelineId=
+                CommandName=
+                CommandType=
+                ScriptName=
+                CommandPath=
+                CommandLine=
+
+
+TimeCreated : 11/16/2026 9:16:06 PM
+Id          : 400
+Message     : Engine state is changed from None to Available.
+
+              Details:
+                NewEngineState=Available
+                PreviousEngineState=None
+
+                SequenceNumber=13
+
+                HostName=ConsoleHost
+                HostVersion=5.1.19041.3803
+                HostId=1e693cfb-e8d5-4b43-86bd-01cddd5aa492
+                HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy
+              Bypass -WindowStyle Hidden -Command whoami | Out-File C:\Users\Hassan\Downloads\stage02_combined.txt
+                EngineVersion=5.1.19041.3803
+                RunspaceId=0e49c47f-1e9a-4e7f-80a6-22d952c898be
+                PipelineId=
+                CommandName=
+                CommandType=
+                ScriptName=
+                CommandPath=
+                CommandLine=
+
+
+TimeCreated : 11/16/2026 9:15:25 PM
+Id          : 403
+Message     : Engine state is changed from Available to Stopped.
+
+              Details:
+                NewEngineState=Stopped
+                PreviousEngineState=Available
+
+                SequenceNumber=47
+
+                HostName=ConsoleHost
+                HostVersion=5.1.19041.3803
+                HostId=1512efcb-1943-457d-9966-39e8b8653365
+                HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -WindowStyle Hidden -Command
+              Get-Date | Out-File C:\Users\Hassan\Downloads\stage02_hidden.txt
+                EngineVersion=5.1.19041.3803
+                RunspaceId=5a17b226-7a78-4b03-b541-2fd7047e13eb
+                PipelineId=
+                CommandName=
+                CommandType=
+                ScriptName=
+                CommandPath=
+                CommandLine=
+
+
+TimeCreated : 11/16/2026 9:15:24 PM
+Id          : 400
+Message     : Engine state is changed from None to Available.
+
+              Details:
+                NewEngineState=Available
+                PreviousEngineState=None
+
+                SequenceNumber=13
+
+                HostName=ConsoleHost
+                HostVersion=5.1.19041.3803
+                HostId=1512efcb-1943-457d-9966-39e8b8653365
+                HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -WindowStyle Hidden -Command
+              Get-Date | Out-File C:\Users\Hassan\Downloads\stage02_hidden.txt
+                EngineVersion=5.1.19041.3803
+                RunspaceId=5a17b226-7a78-4b03-b541-2fd7047e13eb
+                PipelineId=
+                CommandName=
+                CommandType=
+                ScriptName=
+                CommandPath=
+                CommandLine=
+
+
+TimeCreated : 11/16/2026 9:12:51 PM
+Id          : 403
+Message     : Engine state is changed from Available to Stopped.
+
+              Details:
+                NewEngineState=Stopped
+                PreviousEngineState=Available
+
+                SequenceNumber=25
+
+                HostName=ConsoleHost
+                HostVersion=5.1.19041.3803
+                HostId=637c34be-cddc-4d37-81a3-147a85a2c6ae
+                HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass
+              -Command hostname
+                EngineVersion=5.1.19041.3803
+                RunspaceId=c7278438-3f3f-4b2e-953f-fb3a86aa0c9a
+                PipelineId=
+                CommandName=
+                CommandType=
+                ScriptName=
+                CommandPath=
+                CommandLine=
+
+
+TimeCreated : 11/16/2026 9:12:50 PM
+Id          : 400
+Message     : Engine state is changed from None to Available.
+
+              Details:
+                NewEngineState=Available
+                PreviousEngineState=None
+
+                SequenceNumber=13
+
+                HostName=ConsoleHost
+                HostVersion=5.1.19041.3803
+                HostId=637c34be-cddc-4d37-81a3-147a85a2c6ae
+                HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass
+              -Command hostname
+                EngineVersion=5.1.19041.3803
+                RunspaceId=c7278438-3f3f-4b2e-953f-fb3a86aa0c9a
+                PipelineId=
+                CommandName=
+                CommandType=
+                ScriptName=
+                CommandPath=
+                CommandLine=
+
+
+TimeCreated : 11/16/2026 9:12:09 PM
+Id          : 403
+Message     : Engine state is changed from Available to Stopped.
+
+              Details:
+                NewEngineState=Stopped
+                PreviousEngineState=Available
+
+                SequenceNumber=25
+
+                HostName=ConsoleHost
+                HostVersion=5.1.19041.3803
+                HostId=a660a178-2a5d-451a-ab24-190e3c004aba
+                HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -Command whoami
+                EngineVersion=5.1.19041.3803
+                RunspaceId=5b55ec1d-feb1-436c-9b08-23e90121b81b
+                PipelineId=
+                CommandName=
+                CommandType=
+                ScriptName=
+                CommandPath=
+                CommandLine=
+
+
+TimeCreated : 11/16/2026 9:12:08 PM
+Id          : 400
+Message     : Engine state is changed from None to Available.
+
+              Details:
+                NewEngineState=Available
+                PreviousEngineState=None
+
+                SequenceNumber=13
+
+                HostName=ConsoleHost
+                HostVersion=5.1.19041.3803
+                HostId=a660a178-2a5d-451a-ab24-190e3c004aba
+                HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -Command whoami
+                EngineVersion=5.1.19041.3803
+                RunspaceId=5b55ec1d-feb1-436c-9b08-23e90121b81b
+                PipelineId=
+                CommandName=
+                CommandType=
+                ScriptName=
+                CommandPath=
+                CommandLine=
+
+

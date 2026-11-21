@@ -1,0 +1,160 @@
+﻿
+
+TimeCreated : 11/17/2026 5:09:48 AM
+Id          : 403
+ProcessId   : 0
+Message     : Engine state is changed from Available to Stopped. 
+              
+              Details: 
+              	NewEngineState=Stopped
+              	PreviousEngineState=Available
+              
+              	SequenceNumber=35
+              
+              	HostName=ConsoleHost
+              	HostVersion=5.1.19041.3803
+              	HostId=326e9953-ea67-4836-8937-403d50b4c8ba
+              	HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy 
+              Bypass -WindowStyle Hidden -EncodedCommand aABvAHMAdABuAGEAbQBlACAAfAAgAE8AdQB0AC0ARgBpAGwAZQAgAEMAOgBcAF
+              UAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsAG8AYQBkAHMAXABzAHQAYQBnAGUAMAAzAF8AYwBvAG0AYgBpAG4AZQBkAF8
+              AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+              	EngineVersion=5.1.19041.3803
+              	RunspaceId=81c6a3cb-4daa-48c8-9100-4ce6eb12dc2f
+              	PipelineId=
+              	CommandName=
+              	CommandType=
+              	ScriptName=
+              	CommandPath=
+              	CommandLine=
+
+TimeCreated : 11/17/2026 5:09:47 AM
+Id          : 400
+ProcessId   : 0
+Message     : Engine state is changed from None to Available. 
+              
+              Details: 
+              	NewEngineState=Available
+              	PreviousEngineState=None
+              
+              	SequenceNumber=13
+              
+              	HostName=ConsoleHost
+              	HostVersion=5.1.19041.3803
+              	HostId=326e9953-ea67-4836-8937-403d50b4c8ba
+              	HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy 
+              Bypass -WindowStyle Hidden -EncodedCommand aABvAHMAdABuAGEAbQBlACAAfAAgAE8AdQB0AC0ARgBpAGwAZQAgAEMAOgBcAF
+              UAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsAG8AYQBkAHMAXABzAHQAYQBnAGUAMAAzAF8AYwBvAG0AYgBpAG4AZQBkAF8
+              AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+              	EngineVersion=5.1.19041.3803
+              	RunspaceId=81c6a3cb-4daa-48c8-9100-4ce6eb12dc2f
+              	PipelineId=
+              	CommandName=
+              	CommandType=
+              	ScriptName=
+              	CommandPath=
+              	CommandLine=
+
+TimeCreated : 11/17/2026 5:08:21 AM
+Id          : 403
+ProcessId   : 0
+Message     : Engine state is changed from Available to Stopped. 
+              
+              Details: 
+              	NewEngineState=Stopped
+              	PreviousEngineState=Available
+              
+              	SequenceNumber=47
+              
+              	HostName=ConsoleHost
+              	HostVersion=5.1.19041.3803
+              	HostId=aeafd47e-cd6f-4523-a416-f010ebc72958
+              	HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -enc RwBlAHQALQBEAGEAdABlACAAf
+              AAgAE8AdQB0AC0ARgBpAGwAZQAgAEMAOgBcAFUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsAG8AYQBkAHMAXABzAHQAYQ
+              BnAGUAMAAzAF8AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+              	EngineVersion=5.1.19041.3803
+              	RunspaceId=1d441ea0-fe5c-4d93-b9cb-8930f30e91c8
+              	PipelineId=
+              	CommandName=
+              	CommandType=
+              	ScriptName=
+              	CommandPath=
+              	CommandLine=
+
+TimeCreated : 11/17/2026 5:08:20 AM
+Id          : 400
+ProcessId   : 0
+Message     : Engine state is changed from None to Available. 
+              
+              Details: 
+              	NewEngineState=Available
+              	PreviousEngineState=None
+              
+              	SequenceNumber=13
+              
+              	HostName=ConsoleHost
+              	HostVersion=5.1.19041.3803
+              	HostId=aeafd47e-cd6f-4523-a416-f010ebc72958
+              	HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -enc RwBlAHQALQBEAGEAdABlACAAf
+              AAgAE8AdQB0AC0ARgBpAGwAZQAgAEMAOgBcAFUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsAG8AYQBkAHMAXABzAHQAYQ
+              BnAGUAMAAzAF8AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+              	EngineVersion=5.1.19041.3803
+              	RunspaceId=1d441ea0-fe5c-4d93-b9cb-8930f30e91c8
+              	PipelineId=
+              	CommandName=
+              	CommandType=
+              	ScriptName=
+              	CommandPath=
+              	CommandLine=
+
+TimeCreated : 11/17/2026 5:07:44 AM
+Id          : 403
+ProcessId   : 0
+Message     : Engine state is changed from Available to Stopped. 
+              
+              Details: 
+              	NewEngineState=Stopped
+              	PreviousEngineState=Available
+              
+              	SequenceNumber=25
+              
+              	HostName=ConsoleHost
+              	HostVersion=5.1.19041.3803
+              	HostId=46f68870-591b-47d3-84b9-23eb648910f7
+              	HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -EncodedCommand 
+              dwBoAG8AYQBtAGkA
+              	EngineVersion=5.1.19041.3803
+              	RunspaceId=c34d4bf1-8de8-4f13-8067-e0443e7b625e
+              	PipelineId=
+              	CommandName=
+              	CommandType=
+              	ScriptName=
+              	CommandPath=
+              	CommandLine=
+
+TimeCreated : 11/17/2026 5:07:43 AM
+Id          : 400
+ProcessId   : 0
+Message     : Engine state is changed from None to Available. 
+              
+              Details: 
+              	NewEngineState=Available
+              	PreviousEngineState=None
+              
+              	SequenceNumber=13
+              
+              	HostName=ConsoleHost
+              	HostVersion=5.1.19041.3803
+              	HostId=46f68870-591b-47d3-84b9-23eb648910f7
+              	HostApplication=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -EncodedCommand 
+              dwBoAG8AYQBtAGkA
+              	EngineVersion=5.1.19041.3803
+              	RunspaceId=c34d4bf1-8de8-4f13-8067-e0443e7b625e
+              	PipelineId=
+              	CommandName=
+              	CommandType=
+              	ScriptName=
+              	CommandPath=
+              	CommandLine=
+
+
+

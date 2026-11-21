@@ -1,0 +1,18 @@
+﻿
+
+Time    : 11/17/2026 5:07:43 AM
+Encoded : dwBoAG8AYQBtAGkA
+Decoded : whoami
+
+Time    : 11/17/2026 5:08:19 AM
+Encoded : RwBlAHQALQBEAGEAdABlACAAfAAgAE8AdQB0AC0ARgBpAGwAZQAgAEMAOgBcAFUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsA
+          G8AYQBkAHMAXABzAHQAYQBnAGUAMAAzAF8AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+Decoded : Get-Date | Out-File C:\Users\Hassan\Downloads\stage03_encoded.txt
+
+Time    : 11/17/2026 5:09:46 AM
+Encoded : aABvAHMAdABuAGEAbQBlACAAfAAgAE8AdQB0AC0ARgBpAGwAZQAgAEMAOgBcAFUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsA
+          G8AYQBkAHMAXABzAHQAYQBnAGUAMAAzAF8AYwBvAG0AYgBpAG4AZQBkAF8AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+Decoded : hostname | Out-File C:\Users\Hassan\Downloads\stage03_combined_encoded.txt
+
+
+

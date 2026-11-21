@@ -1,0 +1,24 @@
+﻿
+
+Time        : 11/17/2026 5:07:43 AM
+PID         : 232
+ParentPID   : 6036
+CommandLine : "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -EncodedCommand dwBoAG8AYQBtAGkA
+
+Time        : 11/17/2026 5:08:19 AM
+PID         : 6404
+ParentPID   : 6036
+CommandLine : "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -enc RwBlAHQALQBEAGEAdABlACAAfAAgAE8AdQB0AC0A
+              RgBpAGwAZQAgAEMAOgBcAFUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsAG8AYQBkAHMAXABzAHQAYQBnAGUAMAAzAF8AZ
+              QBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+
+Time        : 11/17/2026 5:09:46 AM
+PID         : 4524
+ParentPID   : 6036
+CommandLine : "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -ExecutionPolicy Bypass 
+              -WindowStyle Hidden -EncodedCommand aABvAHMAdABuAGEAbQBlACAAfAAgAE8AdQB0AC0ARgBpAGwAZQAgAEMAOgBcAFUAcwBlA
+              HIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsAG8AYQBkAHMAXABzAHQAYQBnAGUAMAAzAF8AYwBvAG0AYgBpAG4AZQBkAF8AZQBuAG
+              MAbwBkAGUAZAAuAHQAeAB0AA== 
+
+
+

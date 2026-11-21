@@ -1,0 +1,932 @@
+﻿
+
+TimeCreated      : 11/15/2026 10:27:03 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(Out-Default): "Out-Default"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 19
+                           Command Name = 
+                           Command Type = Script
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 148
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:27:03 PM
+Id               : 4104
+ProcessId        : 8556
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   exit
+                   
+                   ScriptBlock ID: 343d1ea7-efd2-4cc1-9005-f3e6be824fb2
+                   Path: 
+
+TimeCreated      : 11/15/2026 10:27:03 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(PSConsoleHostReadLine): "PSConsoleHostReadLine"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 18
+                           Command Name = PSConsoleHostReadLine
+                           Command Type = Function
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 144
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:57 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(Set-StrictMode): "Set-StrictMode"
+                   ParameterBinding(Set-StrictMode): name="Off"; value="True"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 18
+                           Command Name = Set-StrictMode
+                           Command Type = Cmdlet
+                           Script Name = C:\Program Files\WindowsPowerShell\Modules\PSReadline\2.0.0\PSReadLine.psm1
+                           Command Path = 
+                           Sequence Number = 141
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:57 PM
+Id               : 4104
+ProcessId        : 8556
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   prompt
+                   
+                   ScriptBlock ID: 00b4d521-2cb0-40a6-94d1-99f348195c8a
+                   Path: 
+
+TimeCreated      : 11/15/2026 10:25:57 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(Out-Default): "Out-Default"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 16
+                           Command Name = 
+                           Command Type = Script
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 132
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:57 PM
+Id               : 4104
+ProcessId        : 8556
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   hostname
+                   
+                   ScriptBlock ID: 9e9133a8-052c-4af7-9cbe-c701cc7e318e
+                   Path: 
+
+TimeCreated      : 11/15/2026 10:25:57 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(PSConsoleHostReadLine): "PSConsoleHostReadLine"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 15
+                           Command Name = PSConsoleHostReadLine
+                           Command Type = Function
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 124
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:52 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(Set-StrictMode): "Set-StrictMode"
+                   ParameterBinding(Set-StrictMode): name="Off"; value="True"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 15
+                           Command Name = Set-StrictMode
+                           Command Type = Cmdlet
+                           Script Name = C:\Program Files\WindowsPowerShell\Modules\PSReadline\2.0.0\PSReadLine.psm1
+                           Command Path = 
+                           Sequence Number = 121
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:52 PM
+Id               : 4104
+ProcessId        : 8556
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   prompt
+                   
+                   ScriptBlock ID: 1b96f320-f816-4242-9a04-b55095c5a6b9
+                   Path: 
+
+TimeCreated      : 11/15/2026 10:25:52 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(Out-Default): "Out-Default"
+                   ParameterBinding(Out-Default): name="InputObject"; value="11/15/2026 10:25:51 PM"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 13
+                           Command Name = 
+                           Command Type = Script
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 112
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:52 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(Get-Date): "Get-Date"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 13
+                           Command Name = Get-Date
+                           Command Type = Cmdlet
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 106
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:52 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(Set-StrictMode): "Set-StrictMode"
+                   ParameterBinding(Set-StrictMode): name="Version"; value="1.0"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 13
+                           Command Name = Set-StrictMode
+                           Command Type = Cmdlet
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 102
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:52 PM
+Id               : 4104
+ProcessId        : 8556
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   { Set-StrictMode -Version 1; $this.DisplayHint }
+                   
+                   ScriptBlock ID: de0e0d6b-c295-4a59-a660-dd6aaebfc7a7
+                   Path: 
+
+TimeCreated      : 11/15/2026 10:25:52 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(Set-StrictMode): "Set-StrictMode"
+                   ParameterBinding(Set-StrictMode): name="Version"; value="1.0"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 13
+                           Command Name = Set-StrictMode
+                           Command Type = Cmdlet
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 96
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:52 PM
+Id               : 4104
+ProcessId        : 8556
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   { Set-StrictMode -Version 1; $this.DisplayHint }
+                   
+                   ScriptBlock ID: 692aa48b-96a2-44f7-a31c-eb764ea23632
+                   Path: 
+
+TimeCreated      : 11/15/2026 10:25:52 PM
+Id               : 4104
+ProcessId        : 8556
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   Get-Date
+                   
+                   ScriptBlock ID: 225ec45e-3d59-4619-9fa6-4bbc2d793922
+                   Path: 
+
+TimeCreated      : 11/15/2026 10:25:51 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(PSConsoleHostReadLine): "PSConsoleHostReadLine"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 12
+                           Command Name = PSConsoleHostReadLine
+                           Command Type = Function
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 86
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:45 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(Set-StrictMode): "Set-StrictMode"
+                   ParameterBinding(Set-StrictMode): name="Off"; value="True"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 12
+                           Command Name = Set-StrictMode
+                           Command Type = Cmdlet
+                           Script Name = C:\Program Files\WindowsPowerShell\Modules\PSReadline\2.0.0\PSReadLine.psm1
+                           Command Path = 
+                           Sequence Number = 83
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:45 PM
+Id               : 4104
+ProcessId        : 8556
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   prompt
+                   
+                   ScriptBlock ID: f79715ca-4566-4377-9123-57e415b0c38c
+                   Path: 
+
+TimeCreated      : 11/15/2026 10:25:45 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(Out-Default): "Out-Default"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (agent-manager)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (ApplicationFrameHost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (audiodg)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (cmd)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (conhost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (conhost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (conhost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (csrss)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (csrss)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (ctfmon)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (DefenderSessionHelper)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (dllhost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (dllhost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (dwm)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (explorer)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (fontdrvhost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (fontdrvhost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (identity)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (Idle)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (ipc_broker)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (lsass)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (Memory 
+                   Compression)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (MicrosoftEdgeUpdate)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (MoUsoCoreWorker)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (MpDefenderCoreService)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (msedge)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (msedge)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (msedge)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (msedge)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (msedge)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (msedgewebview2)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (msedgewebview2)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (msedgewebview2)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (msedgewebview2)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (msedgewebview2)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (msedgewebview2)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (MsMpEng)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (NisSrv)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (OneDrive.Sync.Service)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (pg_isready)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (postgres)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (postgres)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (postgres)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (postgres)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (postgres)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (postgres)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (postgres)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (postgres)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (powershell)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (powershell)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (python3.13)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (python3.9)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (python3.9)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (Registry)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (RuntimeBroker)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (RuntimeBroker)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (RuntimeBroker)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (RuntimeBroker)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (SearchApp)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (SearchApp)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (SearchIndexer)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (SecurityHealthService)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (SecurityHealthSystray)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (services)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (SgrmBroker)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (ShellExperienceHost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (sihost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (smartscreen)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (smss)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (splunk)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (splunkd)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (splunkd)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (splunkd)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (splunk-postgres)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (splunk-spotlight)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (splunk-supervisor)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (splunk-topology)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (splunk-winevtlog)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (spoolsv)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (StartMenuExperienceHost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (svchost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (Sysmon64)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (System)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (SystemSettings)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (SystemSettingsBroker)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (taskhostw)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (TextInputHost)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (unsecapp)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process 
+                   (UserOOBEBroker)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (VBoxService)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (VBoxTray)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (wininit)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (winlogon)"
+                   ParameterBinding(Out-Default): name="InputObject"; value="System.Diagnostics.Process (WmiPrvSE)"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 9
+                           Command Name = 
+                           Command Type = Script
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 74
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:45 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(Get-Process): "Get-Process"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 9
+                           Command Name = Get-Process
+                           Command Type = Cmdlet
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 68
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:43 PM
+Id               : 4104
+ProcessId        : 8556
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   Get-Process
+                   
+                   ScriptBlock ID: 5ed02e77-6eaf-4bc7-bc0b-70e91a2cb127
+                   Path: 
+
+TimeCreated      : 11/15/2026 10:25:43 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(PSConsoleHostReadLine): "PSConsoleHostReadLine"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 8
+                           Command Name = PSConsoleHostReadLine
+                           Command Type = Function
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 58
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:16 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(Set-StrictMode): "Set-StrictMode"
+                   ParameterBinding(Set-StrictMode): name="Off"; value="True"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 8
+                           Command Name = Set-StrictMode
+                           Command Type = Cmdlet
+                           Script Name = C:\Program Files\WindowsPowerShell\Modules\PSReadline\2.0.0\PSReadLine.psm1
+                           Command Path = 
+                           Sequence Number = 55
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:16 PM
+Id               : 4104
+ProcessId        : 8556
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   prompt
+                   
+                   ScriptBlock ID: e2ac4042-ea81-4f51-baa0-d3678d7ee15b
+                   Path: 
+
+TimeCreated      : 11/15/2026 10:25:16 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(Out-Default): "Out-Default"
+                   ParameterBinding(Out-Default): name="InputObject"; value="8556"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 6
+                           Command Name = 
+                           Command Type = Script
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 46
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:25:16 PM
+Id               : 4104
+ProcessId        : 8556
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   $PID
+                   
+                   ScriptBlock ID: 552516bb-9b00-410c-a167-b9ef1f61f71c
+                   Path: 
+
+TimeCreated      : 11/15/2026 10:25:15 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(PSConsoleHostReadLine): "PSConsoleHostReadLine"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 3
+                           Command Name = PSConsoleHostReadLine
+                           Command Type = Function
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 36
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:24:48 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(Get-Variable): "Get-Variable"
+                   ParameterBinding(Get-Variable): name="Name"; value="host"
+                   ParameterBinding(Get-Variable): name="ValueOnly"; value="True"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 4
+                           Command Name = Get-Variable
+                           Command Type = Cmdlet
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 33
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:24:48 PM
+Id               : 4103
+ProcessId        : 8556
+LevelDisplayName : Information
+Message          : CommandInvocation(Set-StrictMode): "Set-StrictMode"
+                   ParameterBinding(Set-StrictMode): name="Off"; value="True"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = e36f0ba0-014b-490e-bfae-93489f7d052c
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 2c5cb0ce-82a3-4fb1-9224-d1fd5d9c664c
+                           Pipeline ID = 3
+                           Command Name = Set-StrictMode
+                           Command Type = Cmdlet
+                           Script Name = C:\Program Files\WindowsPowerShell\Modules\PSReadline\2.0.0\PSReadLine.psm1
+                           Command Path = 
+                           Sequence Number = 27
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/15/2026 10:24:48 PM
+Id               : 4104
+ProcessId        : 8556
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   prompt
+                   
+                   ScriptBlock ID: 1df6db22-6b20-4e9e-bc9b-7274bd874292
+                   Path: 
+
+
+

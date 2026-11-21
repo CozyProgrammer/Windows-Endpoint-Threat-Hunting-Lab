@@ -1,0 +1,52 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261117050320
+Username: DESKTOP-KJECTI5\Hassan
+RunAs User: DESKTOP-KJECTI5\Hassan
+Configuration Name: 
+Machine: DESKTOP-KJECTI5 (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 6036
+PSVersion: 5.1.19041.3803
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3803
+BuildVersion: 10.0.19041.3803
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Hassan\Desktop\Experiment-03-Suspicious-PowerShell\Evidence\Stage-03-Encoded-Execution\stage03_raw_launcher_transcript.txt
+6036
+PS C:\Users\Hassan> $cmd1 = 'whoami'
+$cmd2 = 'Get-Date | Out-File C:\Users\Hassan\Downloads\stage03_encoded.txt'
+$cmd3 = 'hostname | Out-File C:\Users\Hassan\Downloads\stage03_combined_encoded.txt'
+$enc1 = [Convert]::ToBase64String([Text.Encoding]::Unicode.GetBytes($cmd1))
+$enc2 = [Convert]::ToBase64String([Text.Encoding]::Unicode.GetBytes($cmd2))
+$enc3 = [Convert]::ToBase64String([Text.Encoding]::Unicode.GetBytes($cmd3))
+$enc1; $enc2.Length; $enc3.Length
+dwBoAG8AYQBtAGkA
+176
+200
+PS C:\Users\Hassan> powershell.exe -EncodedCommand $enc1
+desktop-kjecti5\hassan
+PS C:\Users\Hassan> powershell.exe -enc $enc2
+
+PS C:\Users\Hassan> Start-Process powershell.exe -Wait -ArgumentList '-NoProfile','-ExecutionPolicy','Bypass','-WindowStyle','Hidden','-EncodedCommand',$enc3
+PS C:\Users\Hassan> Get-ChildItem C:\Users\Hassan\Downloads\stage03_*
+
+
+    Directory: C:\Users\Hassan\Downloads
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        11/17/2026   5:09 AM             36 stage03_combined_encoded.txt
+-a----        11/17/2026   5:08 AM             92 stage03_encoded.txt
+
+
+PS C:\Users\Hassan> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261117052629
+**********************

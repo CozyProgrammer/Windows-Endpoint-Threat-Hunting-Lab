@@ -1,0 +1,688 @@
+﻿
+
+TimeCreated      : 11/17/2026 5:09:48 AM
+Id               : 4103
+ProcessId        : 6036
+LevelDisplayName : Information
+Message          : CommandInvocation(Set-StrictMode): "Set-StrictMode"
+                   ParameterBinding(Set-StrictMode): name="Off"; value="True"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = eae0f662-6ce0-4457-bbe6-f14b4f06f4a6
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 5770a1f3-a473-4fb8-8afa-d80f7c54ab23
+                           Pipeline ID = 22
+                           Command Name = Set-StrictMode
+                           Command Type = Cmdlet
+                           Script Name = C:\Program Files\WindowsPowerShell\Modules\PSReadline\2.0.0\PSReadLine.psm1
+                           Command Path = 
+                           Sequence Number = 181
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:09:48 AM
+Id               : 4104
+ProcessId        : 6036
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   prompt
+                   
+                   ScriptBlock ID: 90244b19-4bb6-4878-aa71-d11828eb8090
+                   Path: 
+
+TimeCreated      : 11/17/2026 5:09:48 AM
+Id               : 4103
+ProcessId        : 6036
+LevelDisplayName : Information
+Message          : CommandInvocation(Out-Default): "Out-Default"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = eae0f662-6ce0-4457-bbe6-f14b4f06f4a6
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 5770a1f3-a473-4fb8-8afa-d80f7c54ab23
+                           Pipeline ID = 20
+                           Command Name = 
+                           Command Type = Script
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 166
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:09:48 AM
+Id               : 4103
+ProcessId        : 6036
+LevelDisplayName : Information
+Message          : CommandInvocation(Start-Process): "Start-Process"
+                   ParameterBinding(Start-Process): name="Wait"; value="True"
+                   ParameterBinding(Start-Process): name="ArgumentList"; value="-NoProfile, -ExecutionPolicy, Bypass, 
+                   -WindowStyle, Hidden, -EncodedCommand, aABvAHMAdABuAGEAbQBlACAAfAAgAE8AdQB0AC0ARgBpAGwAZQAgAEMAOgBcA
+                   FUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsAG8AYQBkAHMAXABzAHQAYQBnAGUAMAAzAF8AYwBvAG0AYgBpAG4AZ
+                   QBkAF8AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==, ..."
+                   ParameterBinding(Start-Process): name="FilePath"; value="powershell.exe"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = eae0f662-6ce0-4457-bbe6-f14b4f06f4a6
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 5770a1f3-a473-4fb8-8afa-d80f7c54ab23
+                           Pipeline ID = 20
+                           Command Name = Start-Process
+                           Command Type = Cmdlet
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 162
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:09:48 AM
+Id               : 4104
+ProcessId        : 4524
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   $global:?
+                   
+                   ScriptBlock ID: 2da2ff47-672d-4c2b-a2a7-a9fd2294c0c7
+                   Path: 
+
+TimeCreated      : 11/17/2026 5:09:48 AM
+Id               : 4103
+ProcessId        : 4524
+LevelDisplayName : Information
+Message          : CommandInvocation(Out-Default): "Out-Default"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = 326e9953-ea67-4836-8937-403d50b4c8ba
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile 
+                   -ExecutionPolicy Bypass -WindowStyle Hidden -EncodedCommand aABvAHMAdABuAGEAbQBlACAAfAAgAE8AdQB0AC0A
+                   RgBpAGwAZQAgAEMAOgBcAFUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsAG8AYQBkAHMAXABzAHQAYQBnAGUAMAAz
+                   AF8AYwBvAG0AYgBpAG4AZQBkAF8AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 81c6a3cb-4daa-48c8-9100-4ce6eb12dc2f
+                           Pipeline ID = 1
+                           Command Name = 
+                           Command Type = Script
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 32
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:09:48 AM
+Id               : 4103
+ProcessId        : 4524
+LevelDisplayName : Information
+Message          : CommandInvocation(HOSTNAME.EXE): "HOSTNAME.EXE"
+                   CommandInvocation(Out-File): "Out-File"
+                   ParameterBinding(Out-File): name="FilePath"; 
+                   value="C:\Users\Hassan\Downloads\stage03_combined_encoded.txt"
+                   ParameterBinding(Out-File): name="InputObject"; value="DESKTOP-KJECTI5"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = 326e9953-ea67-4836-8937-403d50b4c8ba
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile 
+                   -ExecutionPolicy Bypass -WindowStyle Hidden -EncodedCommand aABvAHMAdABuAGEAbQBlACAAfAAgAE8AdQB0AC0A
+                   RgBpAGwAZQAgAEMAOgBcAFUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsAG8AYQBkAHMAXABzAHQAYQBnAGUAMAAz
+                   AF8AYwBvAG0AYgBpAG4AZQBkAF8AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 81c6a3cb-4daa-48c8-9100-4ce6eb12dc2f
+                           Pipeline ID = 1
+                           Command Name = HOSTNAME.EXE
+                           Command Type = Application
+                           Script Name = 
+                           Command Path = C:\Windows\system32\HOSTNAME.EXE
+                           Sequence Number = 28
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:09:47 AM
+Id               : 4104
+ProcessId        : 4524
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   hostname | Out-File C:\Users\Hassan\Downloads\stage03_combined_encoded.txt
+                   
+                   ScriptBlock ID: a83fea6f-ebb3-413c-a7bb-c6d985c2fcbc
+                   Path: 
+
+TimeCreated      : 11/17/2026 5:09:46 AM
+Id               : 4104
+ProcessId        : 6036
+LevelDisplayName : Warning
+Message          : Creating Scriptblock text (1 of 1):
+                   Start-Process powershell.exe -Wait -ArgumentList 
+                   '-NoProfile','-ExecutionPolicy','Bypass','-WindowStyle','Hidden','-EncodedCommand',$enc3
+                   
+                   ScriptBlock ID: 816f5af6-8dcd-4ff6-bafc-c11beeee5083
+                   Path: 
+
+TimeCreated      : 11/17/2026 5:09:46 AM
+Id               : 4103
+ProcessId        : 6036
+LevelDisplayName : Information
+Message          : CommandInvocation(PSConsoleHostReadLine): "PSConsoleHostReadLine"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = eae0f662-6ce0-4457-bbe6-f14b4f06f4a6
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 5770a1f3-a473-4fb8-8afa-d80f7c54ab23
+                           Pipeline ID = 19
+                           Command Name = PSConsoleHostReadLine
+                           Command Type = Function
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 156
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:08:21 AM
+Id               : 4103
+ProcessId        : 6036
+LevelDisplayName : Information
+Message          : CommandInvocation(Set-StrictMode): "Set-StrictMode"
+                   ParameterBinding(Set-StrictMode): name="Off"; value="True"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = eae0f662-6ce0-4457-bbe6-f14b4f06f4a6
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 5770a1f3-a473-4fb8-8afa-d80f7c54ab23
+                           Pipeline ID = 19
+                           Command Name = Set-StrictMode
+                           Command Type = Cmdlet
+                           Script Name = C:\Program Files\WindowsPowerShell\Modules\PSReadline\2.0.0\PSReadLine.psm1
+                           Command Path = 
+                           Sequence Number = 153
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:08:21 AM
+Id               : 4104
+ProcessId        : 6036
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   prompt
+                   
+                   ScriptBlock ID: 61345d77-c349-49ba-9ce5-a44c8bad9c88
+                   Path: 
+
+TimeCreated      : 11/17/2026 5:08:21 AM
+Id               : 4103
+ProcessId        : 6036
+LevelDisplayName : Information
+Message          : CommandInvocation(Out-Default): "Out-Default"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = eae0f662-6ce0-4457-bbe6-f14b4f06f4a6
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 5770a1f3-a473-4fb8-8afa-d80f7c54ab23
+                           Pipeline ID = 17
+                           Command Name = 
+                           Command Type = Script
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 138
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:08:21 AM
+Id               : 4104
+ProcessId        : 6404
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   $global:?
+                   
+                   ScriptBlock ID: 1d5255a0-4a44-48d2-9871-734c7dc0247c
+                   Path: 
+
+TimeCreated      : 11/17/2026 5:08:21 AM
+Id               : 4103
+ProcessId        : 6404
+LevelDisplayName : Information
+Message          : CommandInvocation(Out-Default): "Out-Default"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = aeafd47e-cd6f-4523-a416-f010ebc72958
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -enc RwBlAHQALQ
+                   BEAGEAdABlACAAfAAgAE8AdQB0AC0ARgBpAGwAZQAgAEMAOgBcAFUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsAG
+                   8AYQBkAHMAXABzAHQAYQBnAGUAMAAzAF8AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 1d441ea0-fe5c-4d93-b9cb-8930f30e91c8
+                           Pipeline ID = 1
+                           Command Name = 
+                           Command Type = Script
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 44
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:08:21 AM
+Id               : 4103
+ProcessId        : 6404
+LevelDisplayName : Information
+Message          : CommandInvocation(Get-Date): "Get-Date"
+                   CommandInvocation(Out-File): "Out-File"
+                   ParameterBinding(Out-File): name="FilePath"; value="C:\Users\Hassan\Downloads\stage03_encoded.txt"
+                   ParameterBinding(Out-File): name="InputObject"; value="11/17/2026 5:08:20 AM"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = aeafd47e-cd6f-4523-a416-f010ebc72958
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -enc RwBlAHQALQ
+                   BEAGEAdABlACAAfAAgAE8AdQB0AC0ARgBpAGwAZQAgAEMAOgBcAFUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsAG
+                   8AYQBkAHMAXABzAHQAYQBnAGUAMAAzAF8AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 1d441ea0-fe5c-4d93-b9cb-8930f30e91c8
+                           Pipeline ID = 1
+                           Command Name = Get-Date
+                           Command Type = Cmdlet
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 40
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:08:21 AM
+Id               : 4103
+ProcessId        : 6404
+LevelDisplayName : Information
+Message          : CommandInvocation(Set-StrictMode): "Set-StrictMode"
+                   ParameterBinding(Set-StrictMode): name="Version"; value="1.0"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = aeafd47e-cd6f-4523-a416-f010ebc72958
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -enc RwBlAHQALQ
+                   BEAGEAdABlACAAfAAgAE8AdQB0AC0ARgBpAGwAZQAgAEMAOgBcAFUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsAG
+                   8AYQBkAHMAXABzAHQAYQBnAGUAMAAzAF8AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 1d441ea0-fe5c-4d93-b9cb-8930f30e91c8
+                           Pipeline ID = 1
+                           Command Name = Set-StrictMode
+                           Command Type = Cmdlet
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 33
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:08:21 AM
+Id               : 4104
+ProcessId        : 6404
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   { Set-StrictMode -Version 1; $this.DisplayHint }
+                   
+                   ScriptBlock ID: 5a71e597-1ef2-4ed2-b326-ded31852e36b
+                   Path: 
+
+TimeCreated      : 11/17/2026 5:08:21 AM
+Id               : 4103
+ProcessId        : 6404
+LevelDisplayName : Information
+Message          : CommandInvocation(Set-StrictMode): "Set-StrictMode"
+                   ParameterBinding(Set-StrictMode): name="Version"; value="1.0"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = aeafd47e-cd6f-4523-a416-f010ebc72958
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -enc RwBlAHQALQ
+                   BEAGEAdABlACAAfAAgAE8AdQB0AC0ARgBpAGwAZQAgAEMAOgBcAFUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsAG
+                   8AYQBkAHMAXABzAHQAYQBnAGUAMAAzAF8AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 1d441ea0-fe5c-4d93-b9cb-8930f30e91c8
+                           Pipeline ID = 1
+                           Command Name = Set-StrictMode
+                           Command Type = Cmdlet
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 27
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:08:21 AM
+Id               : 4104
+ProcessId        : 6404
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   { Set-StrictMode -Version 1; $this.DisplayHint }
+                   
+                   ScriptBlock ID: a38bdd42-36af-4e02-9946-2afb6f2b4250
+                   Path: 
+
+TimeCreated      : 11/17/2026 5:08:20 AM
+Id               : 4104
+ProcessId        : 6404
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   Get-Date | Out-File C:\Users\Hassan\Downloads\stage03_encoded.txt
+                   
+                   ScriptBlock ID: fef1734c-9636-458c-8f53-f6b37579da9b
+                   Path: 
+
+TimeCreated      : 11/17/2026 5:08:19 AM
+Id               : 4104
+ProcessId        : 6036
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   powershell.exe -enc $enc2
+                   
+                   ScriptBlock ID: 719da98e-84b0-4ad5-8e6e-3a87f22e9709
+                   Path: 
+
+TimeCreated      : 11/17/2026 5:08:19 AM
+Id               : 4103
+ProcessId        : 6036
+LevelDisplayName : Information
+Message          : CommandInvocation(PSConsoleHostReadLine): "PSConsoleHostReadLine"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = eae0f662-6ce0-4457-bbe6-f14b4f06f4a6
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 5770a1f3-a473-4fb8-8afa-d80f7c54ab23
+                           Pipeline ID = 16
+                           Command Name = PSConsoleHostReadLine
+                           Command Type = Function
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 130
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:07:44 AM
+Id               : 4103
+ProcessId        : 6036
+LevelDisplayName : Information
+Message          : CommandInvocation(Set-StrictMode): "Set-StrictMode"
+                   ParameterBinding(Set-StrictMode): name="Off"; value="True"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = eae0f662-6ce0-4457-bbe6-f14b4f06f4a6
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 5770a1f3-a473-4fb8-8afa-d80f7c54ab23
+                           Pipeline ID = 16
+                           Command Name = Set-StrictMode
+                           Command Type = Cmdlet
+                           Script Name = C:\Program Files\WindowsPowerShell\Modules\PSReadline\2.0.0\PSReadLine.psm1
+                           Command Path = 
+                           Sequence Number = 127
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:07:44 AM
+Id               : 4104
+ProcessId        : 6036
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   prompt
+                   
+                   ScriptBlock ID: a9a97cf6-5945-4a9f-bb74-5352539eab77
+                   Path: 
+
+TimeCreated      : 11/17/2026 5:07:44 AM
+Id               : 4103
+ProcessId        : 6036
+LevelDisplayName : Information
+Message          : CommandInvocation(Out-Default): "Out-Default"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = eae0f662-6ce0-4457-bbe6-f14b4f06f4a6
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 5770a1f3-a473-4fb8-8afa-d80f7c54ab23
+                           Pipeline ID = 14
+                           Command Name = 
+                           Command Type = Script
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 112
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:07:44 AM
+Id               : 4104
+ProcessId        : 232
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   $global:?
+                   
+                   ScriptBlock ID: 72167f6b-0cc5-4919-a0f2-e9ef56719abf
+                   Path: 
+
+TimeCreated      : 11/17/2026 5:07:44 AM
+Id               : 4103
+ProcessId        : 232
+LevelDisplayName : Information
+Message          : CommandInvocation(Out-Default): "Out-Default"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = 46f68870-591b-47d3-84b9-23eb648910f7
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe 
+                   -EncodedCommand dwBoAG8AYQBtAGkA
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = c34d4bf1-8de8-4f13-8067-e0443e7b625e
+                           Pipeline ID = 1
+                           Command Name = 
+                           Command Type = Script
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 22
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+TimeCreated      : 11/17/2026 5:07:43 AM
+Id               : 4104
+ProcessId        : 232
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   whoami
+                   
+                   ScriptBlock ID: 4c905554-f107-4c6b-9776-2a73cc192093
+                   Path: 
+
+TimeCreated      : 11/17/2026 5:07:42 AM
+Id               : 4104
+ProcessId        : 6036
+LevelDisplayName : Verbose
+Message          : Creating Scriptblock text (1 of 1):
+                   powershell.exe -EncodedCommand $enc1
+                   
+                   ScriptBlock ID: 4408891a-79cf-446b-a339-b53d1a19dcc1
+                   Path: 
+
+TimeCreated      : 11/17/2026 5:07:42 AM
+Id               : 4103
+ProcessId        : 6036
+LevelDisplayName : Information
+Message          : CommandInvocation(PSConsoleHostReadLine): "PSConsoleHostReadLine"
+                   
+                   
+                   Context:
+                           Severity = Informational
+                           Host Name = ConsoleHost
+                           Host Version = 5.1.19041.3803
+                           Host ID = eae0f662-6ce0-4457-bbe6-f14b4f06f4a6
+                           Host Application = C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+                           Engine Version = 5.1.19041.3803
+                           Runspace ID = 5770a1f3-a473-4fb8-8afa-d80f7c54ab23
+                           Pipeline ID = 13
+                           Command Name = PSConsoleHostReadLine
+                           Command Type = Function
+                           Script Name = 
+                           Command Path = 
+                           Sequence Number = 104
+                           User = DESKTOP-KJECTI5\Hassan
+                           Connected User = 
+                           Shell ID = Microsoft.PowerShell
+                   
+                   
+                   User Data:
+                   
+                   
+
+
+

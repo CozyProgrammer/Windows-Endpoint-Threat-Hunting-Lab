@@ -1,0 +1,190 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261117050205
+Username: DESKTOP-KJECTI5\Hassan
+RunAs User: DESKTOP-KJECTI5\Hassan
+Configuration Name: 
+Machine: DESKTOP-KJECTI5 (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 7228
+PSVersion: 5.1.19041.3803
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3803
+BuildVersion: 10.0.19041.3803
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Hassan\Desktop\Experiment-03-Suspicious-PowerShell\Evidence\Stage-03-Encoded-Execution\stage03_raw_collector_transcript.txt
+PS C:\Windows\system32> $s3=Get-Date
+PS C:\Windows\system32> $e3=Get-Date
+PS C:\Windows\system32> $s3; $e3
+
+$sys = Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-Sysmon/Operational'; Id=1,11; StartTime=$s3; EndTime=$e3} |
+  Where-Object { $PSItem.Message -match 'powershell.exe|whoami.exe|hostname.exe|stage03_' -and $PSItem.Message -notmatch 'splunk' }
+$sys | Format-List TimeCreated, Id, Message | Out-File "$root\Logs\Sysmon\sysmon_eid1_11_stage03.txt" -Encoding UTF8
+"Sysmon events: " + @($sys).Count
+
+$pidTable = $sys | Where-Object { $PSItem.Id -eq 1 -and $PSItem.Message -match '(?m)^Image: .*\\powershell\.exe' } | ForEach-Object {
+  $m = $PSItem.Message
+  [pscustomobject]@{
+    Time        = $PSItem.TimeCreated
+    PID         = [int][regex]::Match($m,'(?m)^ProcessId: (\d+)').Groups[1].Value
+    ParentPID   = [int][regex]::Match($m,'(?m)^ParentProcessId: (\d+)').Groups[1].Value
+    CommandLine = [regex]::Match($m,'(?m)^CommandLine: (.*?)\r?$').Groups[1].Value
+  }
+}
+$pidTable | Sort-Object Time | Format-List | Out-File "$root\Logs\Sysmon\stage03_pid_table.txt" -Encoding UTF8
+$pidTable | Sort-Object Time | Format-Table Time, PID, ParentPID -AutoSize
+
+$launcherPid = 6036
+$pids3 = @($launcherPid) + @($pidTable | ForEach-Object { $PSItem.PID })
+$pids3
+
+Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-PowerShell/Operational'; Id=4103,4104; StartTime=$s3; EndTime=$e3} |
+  Where-Object { $pids3 -contains $PSItem.ProcessId } |
+  Format-List TimeCreated, Id, ProcessId, LevelDisplayName, Message |
+  Out-File "$root\Logs\PowerShell\powershell_4103_4104_stage03.txt" -Encoding UTF8
+
+Get-WinEvent -FilterHashtable @{LogName='Windows PowerShell'; Id=400,403; StartTime=$s3; EndTime=$e3} |
+  Format-List TimeCreated, Id, ProcessId, Message |
+  Out-File "$root\Logs\Windows-Events\winps_400_403_stage03.txt" -Encoding UTF8
+
+Tuesday, November 17, 2026 5:07:00 AM
+Tuesday, November 17, 2026 5:10:11 AM
+Sysmon events: 10
+
+
+
+Time                   PID ParentPID
+----                   --- ---------
+11/17/2026 5:07:43 AM  232      6036
+11/17/2026 5:08:19 AM 6404      6036
+11/17/2026 5:09:46 AM 4524      6036
+
+
+6036
+4524
+6404
+232
+PS C:\Windows\system32> (Select-String -Path "$root\Logs\Sysmon\sysmon_eid1_11_stage03.txt" -Pattern '^TimeCreated').Count
+(Select-String -Path "$root\Logs\Windows-Events\winps_400_403_stage03.txt" -Pattern '^TimeCreated').Count
+(Select-String -Path "$root\Logs\PowerShell\powershell_4103_4104_stage03.txt" -Pattern '^Id\s+: 4104').Count
+Get-ChildItem "$root\Logs" -Recurse -Filter *stage03*.txt | Select-Object Name, Length
+10
+6
+14
+
+Name                             Length
+----                             ------
+powershell_4103_4104_stage03.txt  30802
+stage03_pid_table.txt              1040
+sysmon_eid1_11_stage03.txt        11004
+winps_400_403_stage03.txt          6229
+
+
+PS C:\Windows\system32> $decoded = $sys | Where-Object { $PSItem.Id -eq 1 -and $PSItem.Message -match '(?m)^Image: .*\\powershell\.exe' } | ForEach-Object {
+  $cl = [regex]::Match($PSItem.Message,'(?m)^CommandLine: (.*?)\r?$').Groups[1].Value
+  $mm = [regex]::Match($cl,'(?i)-e(?:nc|ncodedcommand)?\s+([A-Za-z0-9+/=]{8,})')
+  if ($mm.Success) {
+    [pscustomobject]@{
+      Time    = $PSItem.TimeCreated
+      Encoded = $mm.Groups[1].Value
+      Decoded = [Text.Encoding]::Unicode.GetString([Convert]::FromBase64String($mm.Groups[1].Value))
+    }
+  }
+}
+$decoded | Sort-Object Time | Format-List | Out-File "$root\Evidence\Stage-03-Encoded-Execution\stage03_decoded_results.txt" -Encoding UTF8
+$decoded | Sort-Object Time | Format-List
+
+
+Time    : 11/17/2026 5:07:43 AM
+Encoded : dwBoAG8AYQBtAGkA
+Decoded : whoami
+
+Time    : 11/17/2026 5:08:19 AM
+Encoded : RwBlAHQALQBEAGEAdABlACAAfAAgAE8AdQB0AC0ARgBpAGwAZQAgAEMAOgBcAFUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsA
+          G8AYQBkAHMAXABzAHQAYQBnAGUAMAAzAF8AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+Decoded : Get-Date | Out-File C:\Users\Hassan\Downloads\stage03_encoded.txt
+
+Time    : 11/17/2026 5:09:46 AM
+Encoded : aABvAHMAdABuAGEAbQBlACAAfAAgAE8AdQB0AC0ARgBpAGwAZQAgAEMAOgBcAFUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsA
+          G8AYQBkAHMAXABzAHQAYQBnAGUAMAAzAF8AYwBvAG0AYgBpAG4AZQBkAF8AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+Decoded : hostname | Out-File C:\Users\Hassan\Downloads\stage03_combined_encoded.txt
+
+
+
+PS C:\Windows\system32> Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-Sysmon/Operational'; Id=1,11; StartTime=$s3; EndTime=$e3} |
+  Where-Object { $PSItem.Message -match 'powershell.exe|whoami.exe|hostname.exe|stage03_' -and $PSItem.Message -notmatch 'splunk' } |
+  Sort-Object TimeCreated |
+  Format-Table TimeCreated, Id, @{n='Detail';e={ ($PSItem.Message -split "\r?\n" | Where-Object { $PSItem -match '^(CommandLine|TargetFilename):' } | Select-Object -First 1) }} -Wrap
+
+TimeCreated           Id Detail
+-----------           -- ------
+11/17/2026 5:07:43 AM  1 CommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -EncodedCommand
+                         dwBoAG8AYQBtAGkA
+11/17/2026 5:07:43 AM 11 TargetFilename: C:\Users\Hassan\AppData\Local\Temp\__PSScriptPolicyTest_t54l0h00.h1c.ps1
+11/17/2026 5:07:43 AM  1 CommandLine: "C:\Windows\system32\whoami.exe"
+11/17/2026 5:08:19 AM  1 CommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -enc RwBlAHQALQBEAGEA
+                         dABlACAAfAAgAE8AdQB0AC0ARgBpAGwAZQAgAEMAOgBcAFUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsAG
+                         8AYQBkAHMAXABzAHQAYQBnAGUAMAAzAF8AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+11/17/2026 5:08:19 AM 11 TargetFilename: C:\Users\Hassan\AppData\Local\Temp\__PSScriptPolicyTest_ozelph55.l1n.ps1
+11/17/2026 5:08:20 AM 11 TargetFilename: C:\Users\Hassan\Downloads\stage03_encoded.txt
+11/17/2026 5:09:46 AM  1 CommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile
+                         -ExecutionPolicy Bypass -WindowStyle Hidden -EncodedCommand aABvAHMAdABuAGEAbQBlACAAfAAgAE8AdQ
+                         B0AC0ARgBpAGwAZQAgAEMAOgBcAFUAcwBlAHIAcwBcAEgAYQBzAHMAYQBuAFwARABvAHcAbgBsAG8AYQBkAHMAXABzAHQA
+                         YQBnAGUAMAAzAF8AYwBvAG0AYgBpAG4AZQBkAF8AZQBuAGMAbwBkAGUAZAAuAHQAeAB0AA==
+11/17/2026 5:09:47 AM 11 TargetFilename: C:\Users\Hassan\AppData\Local\Temp\__PSScriptPolicyTest_wbvm4w4j.tls.ps1
+11/17/2026 5:09:48 AM 11 TargetFilename: C:\Users\Hassan\Downloads\stage03_combined_encoded.txt
+11/17/2026 5:09:48 AM  1 CommandLine: "C:\Windows\system32\HOSTNAME.EXE"
+
+
+PS C:\Windows\system32> Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-PowerShell/Operational'; Id=4104; StartTime=$s3; EndTime=$e3} |
+  Where-Object { $pids3 -contains $PSItem.ProcessId } |
+  Sort-Object TimeCreated |
+  Format-Table TimeCreated, LevelDisplayName, ProcessId, @{n='ScriptBlock';e={ ($PSItem.Message -split "\r?\n")[1] }} -Wrap
+
+TimeCreated           LevelDisplayName ProcessId ScriptBlock
+-----------           ---------------- --------- -----------
+11/17/2026 5:07:42 AM Verbose               6036 powershell.exe -EncodedCommand $enc1
+11/17/2026 5:07:43 AM Verbose                232 whoami
+11/17/2026 5:07:44 AM Verbose                232 $global:?
+11/17/2026 5:07:44 AM Verbose               6036 prompt
+11/17/2026 5:08:19 AM Verbose               6036 powershell.exe -enc $enc2
+11/17/2026 5:08:20 AM Verbose               6404 Get-Date | Out-File C:\Users\Hassan\Downloads\stage03_encoded.txt
+11/17/2026 5:08:21 AM Verbose               6404 { Set-StrictMode -Version 1; $this.DisplayHint }
+11/17/2026 5:08:21 AM Verbose               6404 { Set-StrictMode -Version 1; $this.DisplayHint }
+11/17/2026 5:08:21 AM Verbose               6404 $global:?
+11/17/2026 5:08:21 AM Verbose               6036 prompt
+11/17/2026 5:09:46 AM Warning               6036 Start-Process powershell.exe -Wait -ArgumentList '-NoProfile','-Execut
+                                                 ionPolicy','Bypass','-WindowStyle','Hidden','-EncodedCommand',$enc3
+11/17/2026 5:09:47 AM Verbose               4524 hostname | Out-File
+                                                 C:\Users\Hassan\Downloads\stage03_combined_encoded.txt
+11/17/2026 5:09:48 AM Verbose               4524 $global:?
+11/17/2026 5:09:48 AM Verbose               6036 prompt
+
+
+PS C:\Windows\system32> Stop_Transcript
+Stop_Transcript : The term 'Stop_Transcript' is not recognized as the name of a cmdlet, function, script file, or 
+operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try 
+again.
+At line:1 char:1
++ Stop_Transcript
++ ~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Stop_Transcript:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+Stop_Transcript : The term 'Stop_Transcript' is not recognized as the name of a cmdlet, function, script file, or
+operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try
+again.
+At line:1 char:1
++ Stop_Transcript
++ ~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Stop_Transcript:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Windows\system32> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261117052609
+**********************

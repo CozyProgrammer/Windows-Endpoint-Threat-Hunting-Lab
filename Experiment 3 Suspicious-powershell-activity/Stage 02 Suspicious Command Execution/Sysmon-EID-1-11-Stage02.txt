@@ -1,0 +1,287 @@
+﻿TimeCreated : 11/16/2026 9:16:07 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-16 16:16:07.344
+              ProcessGuid: {9be3f2bc-2c47-6afb-2710-000000002300}
+              ProcessId: 7444
+              Image: C:\Windows\System32\whoami.exe
+              FileVersion: 10.0.19041.1 (WinBuild.160101.0800)
+              Description: whoami - displays logged on user information
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: whoami.exe
+              CommandLine: "C:\Windows\system32\whoami.exe"
+              CurrentDirectory: C:\Users\Hassan\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-240a-6afb-40a5-040000000000}
+              LogonId: 0x4A540
+              TerminalSessionId: 1
+              IntegrityLevel: Medium
+              Hashes: MD5=A4A6924F3EAF97981323703D38FD99C4,SHA256=1D4902A04D99E8CCBFE7085E63155955FEE397449D386453F6C45
+              2AE407B8743,IMPHASH=7FF0758B766F747CE57DFAC70743FB88
+              ParentProcessGuid: {9be3f2bc-2c46-6afb-2410-000000002300}
+              ParentProcessId: 8756
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile
+              -ExecutionPolicy Bypass -WindowStyle Hidden -Command whoami | Out-File
+              C:\Users\Hassan\Downloads\stage02_combined.txt
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+
+TimeCreated : 11/16/2026 9:16:07 PM
+Id          : 11
+Message     : File created:
+              RuleName: Downloads
+              UtcTime: 2026-11-16 16:16:07.323
+              ProcessGuid: {9be3f2bc-2c46-6afb-2410-000000002300}
+              ProcessId: 8756
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              TargetFilename: C:\Users\Hassan\Downloads\stage02_combined.txt
+              CreationUtcTime: 2026-11-16 16:16:07.323
+              User: DESKTOP-KJECTI5\Hassan
+
+
+TimeCreated : 11/16/2026 9:16:06 PM
+Id          : 11
+Message     : File created:
+              RuleName: -
+              UtcTime: 2026-11-16 16:16:06.712
+              ProcessGuid: {9be3f2bc-2c46-6afb-2410-000000002300}
+              ProcessId: 8756
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              TargetFilename: C:\Users\Hassan\AppData\Local\Temp\__PSScriptPolicyTest_fryq1vbs.1bq.ps1
+              CreationUtcTime: 2026-11-16 16:16:06.712
+              User: DESKTOP-KJECTI5\Hassan
+
+
+TimeCreated : 11/16/2026 9:16:06 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-16 16:16:06.170
+              ProcessGuid: {9be3f2bc-2c46-6afb-2410-000000002300}
+              ProcessId: 8756
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Windows PowerShell
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: PowerShell.EXE
+              CommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -ExecutionPolicy
+              Bypass -WindowStyle Hidden -Command whoami | Out-File C:\Users\Hassan\Downloads\stage02_combined.txt
+              CurrentDirectory: C:\Users\Hassan\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-240a-6afb-40a5-040000000000}
+              LogonId: 0x4A540
+              TerminalSessionId: 1
+              IntegrityLevel: Medium
+              Hashes: MD5=6726185B70B5ADF05E8A1A1DF82EBF30,SHA256=64DD55E1C2373DEED25C2776F553C632E58C45E56A0E4639DFD54
+              EE97EAB9C19,IMPHASH=E3007C8E0098D06ABF617EEE6F0C5ABD
+              ParentProcessGuid: {9be3f2bc-2b0e-6afb-8e0d-000000002300}
+              ParentProcessId: 2024
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+
+TimeCreated : 11/16/2026 9:15:25 PM
+Id          : 11
+Message     : File created:
+              RuleName: Downloads
+              UtcTime: 2026-11-16 16:15:25.015
+              ProcessGuid: {9be3f2bc-2c1b-6afb-c10f-000000002300}
+              ProcessId: 4012
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              TargetFilename: C:\Users\Hassan\Downloads\stage02_hidden.txt
+              CreationUtcTime: 2026-11-16 16:15:25.015
+              User: DESKTOP-KJECTI5\Hassan
+
+
+TimeCreated : 11/16/2026 9:15:24 PM
+Id          : 11
+Message     : File created:
+              RuleName: -
+              UtcTime: 2026-11-16 16:15:24.463
+              ProcessGuid: {9be3f2bc-2c1b-6afb-c10f-000000002300}
+              ProcessId: 4012
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              TargetFilename: C:\Users\Hassan\AppData\Local\Temp\__PSScriptPolicyTest_vga5nfnj.zd4.ps1
+              CreationUtcTime: 2026-11-16 16:15:24.463
+              User: DESKTOP-KJECTI5\Hassan
+
+
+TimeCreated : 11/16/2026 9:15:23 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-16 16:15:23.637
+              ProcessGuid: {9be3f2bc-2c1b-6afb-c10f-000000002300}
+              ProcessId: 4012
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Windows PowerShell
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: PowerShell.EXE
+              CommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -WindowStyle Hidden -Command
+              Get-Date | Out-File C:\Users\Hassan\Downloads\stage02_hidden.txt
+              CurrentDirectory: C:\Users\Hassan\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-240a-6afb-40a5-040000000000}
+              LogonId: 0x4A540
+              TerminalSessionId: 1
+              IntegrityLevel: Medium
+              Hashes: MD5=6726185B70B5ADF05E8A1A1DF82EBF30,SHA256=64DD55E1C2373DEED25C2776F553C632E58C45E56A0E4639DFD54
+              EE97EAB9C19,IMPHASH=E3007C8E0098D06ABF617EEE6F0C5ABD
+              ParentProcessGuid: {9be3f2bc-2b0e-6afb-8e0d-000000002300}
+              ParentProcessId: 2024
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+
+TimeCreated : 11/16/2026 9:12:50 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-16 16:12:50.957
+              ProcessGuid: {9be3f2bc-2b82-6afb-910e-000000002300}
+              ProcessId: 4600
+              Image: C:\Windows\System32\HOSTNAME.EXE
+              FileVersion: 10.0.19041.1 (WinBuild.160101.0800)
+              Description: Hostname APP
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: hostname.exe
+              CommandLine: "C:\Windows\system32\HOSTNAME.EXE"
+              CurrentDirectory: C:\Users\Hassan\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-240a-6afb-40a5-040000000000}
+              LogonId: 0x4A540
+              TerminalSessionId: 1
+              IntegrityLevel: Medium
+              Hashes: MD5=33AFAA43B84BDEAB12E02F9DBD2B2EE0,SHA256=A90C3FB350A11C6F6A6EFA9607987D924D1DE65E09CA9FAF2E0E0
+              E00531EE335,IMPHASH=5CD891320C666621E9783444DB8CBA78
+              ParentProcessGuid: {9be3f2bc-2b81-6afb-8a0e-000000002300}
+              ParentProcessId: 5592
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -ExecutionPolicy Bypass
+              -Command hostname
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+
+TimeCreated : 11/16/2026 9:12:49 PM
+Id          : 11
+Message     : File created:
+              RuleName: -
+              UtcTime: 2026-11-16 16:12:49.721
+              ProcessGuid: {9be3f2bc-2b81-6afb-8a0e-000000002300}
+              ProcessId: 5592
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              TargetFilename: C:\Users\Hassan\AppData\Local\Temp\__PSScriptPolicyTest_ktwgpwea.4cj.ps1
+              CreationUtcTime: 2026-11-16 16:12:49.721
+              User: DESKTOP-KJECTI5\Hassan
+
+
+TimeCreated : 11/16/2026 9:12:49 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-16 16:12:49.145
+              ProcessGuid: {9be3f2bc-2b81-6afb-8a0e-000000002300}
+              ProcessId: 5592
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Windows PowerShell
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: PowerShell.EXE
+              CommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -ExecutionPolicy Bypass
+              -Command hostname
+              CurrentDirectory: C:\Users\Hassan\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-240a-6afb-40a5-040000000000}
+              LogonId: 0x4A540
+              TerminalSessionId: 1
+              IntegrityLevel: Medium
+              Hashes: MD5=6726185B70B5ADF05E8A1A1DF82EBF30,SHA256=64DD55E1C2373DEED25C2776F553C632E58C45E56A0E4639DFD54
+              EE97EAB9C19,IMPHASH=E3007C8E0098D06ABF617EEE6F0C5ABD
+              ParentProcessGuid: {9be3f2bc-2b0e-6afb-8e0d-000000002300}
+              ParentProcessId: 2024
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+
+TimeCreated : 11/16/2026 9:12:09 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-16 16:12:09.214
+              ProcessGuid: {9be3f2bc-2b59-6afb-3c0e-000000002300}
+              ProcessId: 6988
+              Image: C:\Windows\System32\whoami.exe
+              FileVersion: 10.0.19041.1 (WinBuild.160101.0800)
+              Description: whoami - displays logged on user information
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: whoami.exe
+              CommandLine: "C:\Windows\system32\whoami.exe"
+              CurrentDirectory: C:\Users\Hassan\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-240a-6afb-40a5-040000000000}
+              LogonId: 0x4A540
+              TerminalSessionId: 1
+              IntegrityLevel: Medium
+              Hashes: MD5=A4A6924F3EAF97981323703D38FD99C4,SHA256=1D4902A04D99E8CCBFE7085E63155955FEE397449D386453F6C45
+              2AE407B8743,IMPHASH=7FF0758B766F747CE57DFAC70743FB88
+              ParentProcessGuid: {9be3f2bc-2b58-6afb-370e-000000002300}
+              ParentProcessId: 9212
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -Command whoami
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+
+TimeCreated : 11/16/2026 9:12:08 PM
+Id          : 11
+Message     : File created:
+              RuleName: -
+              UtcTime: 2026-11-16 16:12:08.744
+              ProcessGuid: {9be3f2bc-2b58-6afb-370e-000000002300}
+              ProcessId: 9212
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              TargetFilename: C:\Users\Hassan\AppData\Local\Temp\__PSScriptPolicyTest_gt3l3hlk.2fc.ps1
+              CreationUtcTime: 2026-11-16 16:12:08.744
+              User: DESKTOP-KJECTI5\Hassan
+
+
+TimeCreated : 11/16/2026 9:12:08 PM
+Id          : 1
+Message     : Process Create:
+              RuleName: -
+              UtcTime: 2026-11-16 16:12:08.553
+              ProcessGuid: {9be3f2bc-2b58-6afb-370e-000000002300}
+              ProcessId: 9212
+              Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              FileVersion: 10.0.19041.3636 (WinBuild.160101.0800)
+              Description: Windows PowerShell
+              Product: Microsoft® Windows® Operating System
+              Company: Microsoft Corporation
+              OriginalFileName: PowerShell.EXE
+              CommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -Command whoami
+              CurrentDirectory: C:\Users\Hassan\
+              User: DESKTOP-KJECTI5\Hassan
+              LogonGuid: {9be3f2bc-240a-6afb-40a5-040000000000}
+              LogonId: 0x4A540
+              TerminalSessionId: 1
+              IntegrityLevel: Medium
+              Hashes: MD5=6726185B70B5ADF05E8A1A1DF82EBF30,SHA256=64DD55E1C2373DEED25C2776F553C632E58C45E56A0E4639DFD54
+              EE97EAB9C19,IMPHASH=E3007C8E0098D06ABF617EEE6F0C5ABD
+              ParentProcessGuid: {9be3f2bc-2b0e-6afb-8e0d-000000002300}
+              ParentProcessId: 2024
+              ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+              ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+              ParentUser: DESKTOP-KJECTI5\Hassan
+
+
