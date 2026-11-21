@@ -1,0 +1,21 @@
+title: New Value Added To The Registry Run Key
+id: 4dd0dc3a-96ed-4845-b74f-9b97ef437f14
+status: experimental
+description: >
+  Detects a value set under the CurrentVersion Run registry key (Sysmon Event 13). Observed in
+  Experiment 04 (Simulation 1), where exp04_run was added and the payload started after sign-in.
+author: Muhammad Hassan Javed
+date: 2026/11/21
+tags:
+  - attack.persistence
+  - attack.t1547.001
+logsource:
+  category: registry_set
+  product: windows
+detection:
+  selection:
+    TargetObject|contains: '\Software\Microsoft\Windows\CurrentVersion\Run\'
+  condition: selection
+falsepositives:
+  - Legitimate software installers that start with Windows. Check which program wrote the value and what it points to.
+level: medium

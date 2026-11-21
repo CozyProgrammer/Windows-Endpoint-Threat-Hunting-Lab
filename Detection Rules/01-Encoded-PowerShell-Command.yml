@@ -1,0 +1,29 @@
+title: PowerShell Started With An Encoded Command
+id: ebd30ea8-e1a1-4528-b03f-f9d57fa3e291
+status: experimental
+description: >
+  Detects powershell.exe launched with -EncodedCommand or -enc. Observed in Experiment 03 (Stage 03),
+  where Sysmon Event 1 showed only the Base64 string and Event 4104 showed the decoded command.
+author: Muhammad Hassan Javed
+date: 2026/11/21
+tags:
+  - attack.execution
+  - attack.t1059.001
+  - attack.defense_evasion
+  - attack.t1027.010
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_image:
+    Image|endswith:
+      - '\powershell.exe'
+      - '\pwsh.exe'
+  selection_flag:
+    CommandLine|contains:
+      - ' -enc '
+      - ' -EncodedCommand '
+  condition: selection_image and selection_flag
+falsepositives:
+  - Administration tools and installers that pass encoded commands. Decode the string and check the parent process and user.
+level: medium

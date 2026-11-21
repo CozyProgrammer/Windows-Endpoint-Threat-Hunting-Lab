@@ -1,0 +1,21 @@
+title: User Account Locked Out
+id: 1424ca6a-e525-442c-bf0b-a9d3d40b2a67
+status: experimental
+description: >
+  Detects Windows Security Event 4740. Observed in Experiment 02 (Part 2), where 10 counted wrong
+  passwords against LabUser from KALI produced one 4740 event.
+author: Muhammad Hassan Javed
+date: 2026/11/21
+tags:
+  - attack.credential_access
+  - attack.t1110
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4740
+  condition: selection
+falsepositives:
+  - A real user forgetting a password. Check the Caller Computer Name and the failed-logon (4625) events before it.
+level: medium

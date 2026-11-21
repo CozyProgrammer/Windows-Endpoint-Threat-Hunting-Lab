@@ -1,0 +1,28 @@
+title: Hidden PowerShell Window With Execution Policy Bypass
+id: 713efafe-abca-4602-8a26-cde3de36a52a
+status: experimental
+description: >
+  Detects powershell.exe launched with both -ExecutionPolicy Bypass and -WindowStyle Hidden.
+  Observed in Experiment 03 (Stage 02, test 4, PID 8756 and Stage 03, test 3, PID 4524). The launcher's
+  Event 4104 block was also logged at Warning level.
+author: Muhammad Hassan Javed
+date: 2026/11/21
+tags:
+  - attack.execution
+  - attack.t1059.001
+  - attack.defense_evasion
+  - attack.t1564.003
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_image:
+    Image|endswith: '\powershell.exe'
+  selection_flags:
+    CommandLine|contains|all:
+      - 'Bypass'
+      - 'Hidden'
+  condition: selection_image and selection_flags
+falsepositives:
+  - Scheduled tasks and software installers that run hidden scripts. Check what file was written (Sysmon Event 11) and who started it.
+level: medium
