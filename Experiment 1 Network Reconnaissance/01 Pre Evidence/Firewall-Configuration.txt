@@ -1,0 +1,25 @@
+﻿
+
+Name                : Domain
+Enabled             : True
+LogAllowed          : True
+LogBlocked          : True
+LogFileName         : %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+LogMaxSizeKilobytes : 16384
+
+Name                : Private
+Enabled             : True
+LogAllowed          : True
+LogBlocked          : True
+LogFileName         : %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+LogMaxSizeKilobytes : 16384
+
+Name                : Public
+Enabled             : True
+LogAllowed          : True
+LogBlocked          : True
+LogFileName         : %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+LogMaxSizeKilobytes : 16384
+
+
+

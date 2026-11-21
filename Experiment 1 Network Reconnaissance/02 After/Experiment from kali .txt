@@ -1,0 +1,8 @@
+# Nmap 7.99 scan initiated Sat Nov 21 08:10:28 2026 as: /usr/lib/nmap/nmap --privileged -sT -Pn -n -p 1-1000 --reason -oN experiment.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up, received user-set (0.0013s latency).
+Not shown: 999 filtered tcp ports (no-response)
+PORT   STATE SERVICE REASON
+80/tcp open  http    syn-ack
+
+# Nmap done at Sat Nov 21 08:10:34 2026 -- 1 IP address (1 host up) scanned in 6.72 seconds
